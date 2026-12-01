@@ -1,11 +1,646 @@
 [
   {
     "associatedCards": [],
+    "associatedCardRefs": [
+      "98NX013",
+      "98NX012",
+      "98NX010"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX011.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX011-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "<link=card.cardA><style=AssociatedCard>血液奔流</style></link>、<link=card.cardB><style=AssociatedCard>紅血の沼</style></link>、<link=card.cardC><style=AssociatedCard>真紅の取引</style></link>のいずれかをプレイする。",
+    "descriptionRaw": "血液奔流、紅血の沼、真紅の取引のいずれかをプレイする。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "SIXMOREVODKA",
+    "name": "操血術",
+    "cardCode": "98NX011",
+    "keywords": [
+      "ファスト"
+    ],
+    "keywordRefs": [
+      "Fast"
+    ],
+    "spellSpeed": "ファスト",
+    "spellSpeedRef": "Fast",
+    "rarity": "なし",
+    "rarityRef": "None",
+    "subtypes": [],
+    "supertype": "",
+    "type": "スペル",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "コモンオンリー",
+      "エターナル",
+      "イーブンコスト",
+      "シングルトン",
+      "スタンダード"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98NX003T1",
+      "98NX003T2",
+      "04NX022T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX003-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 5,
+    "cost": 4,
+    "health": 3,
+    "description": "各ラウンドでこのユニットが初めて敵をキルする時、手札に<link=card.create><style=AssociatedCard>闇夜の襲撃</style></link>を1枚生成する。",
+    "descriptionRaw": "各ラウンドでこのユニットが初めて敵をキルする時、手札に闇夜の襲撃を1枚生成する。",
+    "levelupDescription": "あなたが合計5回以上アタックした時<style=Variable></style>。",
+    "levelupDescriptionRaw": "あなたが合計5回以上アタックした時。",
+    "flavorText": "「あんたの言うとおりだ！メダルダ将軍は俺のことを戦士としても、戦略家としても尊敬しちゃいない！昇進しようと努力したのによ。目にもの見せてやるぜ！」\n- 名もなきノクサス兵士(死亡したと思われる)",
+    "artistName": "Envar Studio",
+    "name": "アンベッサ",
+    "cardCode": "98NX003",
+    "keywords": [
+      "チャレンジャー",
+      "バリア"
+    ],
+    "keywordRefs": [
+      "Challenger",
+      "Barrier"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "チャンピオン",
+    "rarityRef": "Champion",
+    "subtypes": [],
+    "supertype": "チャンピオン",
+    "type": "ユニット",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98NX003",
+      "98NX003T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX003T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX003T2-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 6,
+    "health": 0,
+    "description": "味方1体が敵1体を<link=vocab.Strike><style=Vocab>ストライク</style></link>する。相手が力尽きた場合、<link=vocab.Rally><style=Vocab>奮起</style></link>する。\r\nデッキに<link=card.level1><style=AssociatedCard>アンベッサ</style></link>を1枚生成する。",
+    "descriptionRaw": "味方1体が敵1体をストライクする。相手が力尽きた場合、奮起する。\r\nデッキにアンベッサを1枚生成する。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "「十分な人数が集まると、将軍はノクサス人であることの意味を延々と説明した。その後、処刑が始まり…そこで支配されたことに気づいた」\n- 徴兵 ヴァリスカ・トゥコ",
+    "artistName": "League of Legends",
+    "name": "アンベッサの公開処刑",
+    "cardCode": "98NX003T2",
+    "keywords": [
+      "スロウ"
+    ],
+    "keywordRefs": [
+      "Slow"
+    ],
+    "spellSpeed": "スロウ",
+    "spellSpeedRef": "Slow",
+    "rarity": "なし",
+    "rarityRef": "None",
+    "subtypes": [],
+    "supertype": "チャンピオン",
+    "type": "スペル",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98NX003",
+      "98NX003T2",
+      "04NX022T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX003T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX003T1-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 6,
+    "cost": 4,
+    "health": 4,
+    "description": "各ラウンドでこのユニットが初めて敵をキルする時、<link=vocab.Rally><style=Vocab>奮起</style></link>する。",
+    "descriptionRaw": "各ラウンドでこのユニットが初めて敵をキルする時、奮起する。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "「実は…あんたの言うとおりに、メダルダ将軍に意見を主張したんだ。すると『お前は消耗品だ』『ただの駒にすぎん』『私の時間を無駄にするなら死んでもらう』と言われたよ。だから、頭を下げることにするよ…頭があるうちはな」\n- 名もなきノクサス兵 (死亡したと思われる)",
+    "artistName": "Envar Studio",
+    "name": "アンベッサ",
+    "cardCode": "98NX003T1",
+    "keywords": [
+      "チャレンジャー",
+      "バリア"
+    ],
+    "keywordRefs": [
+      "Challenger",
+      "Barrier"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "チャンピオン",
+    "rarityRef": "Champion",
+    "subtypes": [],
+    "supertype": "チャンピオン",
+    "type": "ユニット",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH010.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH010-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX007-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 4,
+    "health": 0,
+    "description": "味方のフォロワー1体とまったく同じコピーを1体召喚する。",
+    "descriptionRaw": "味方のフォロワー1体とまったく同じコピーを1体召喚する。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "「あなたは最高の栄誉、ノクサスに仕えるために選ばれました。あなたは帝国に誇りをもたらし、英雄として一生を終えるでしょう」\n- ノクサスの徴兵通知",
+    "artistName": "Wild Blue",
+    "name": "徴兵",
+    "cardCode": "98NX007",
+    "keywords": [
+      "スロウ"
+    ],
+    "keywordRefs": [
+      "Slow"
+    ],
+    "spellSpeed": "スロウ",
+    "spellSpeedRef": "Slow",
+    "rarity": "エピック",
+    "rarityRef": "Epic",
+    "subtypes": [],
+    "supertype": "",
+    "type": "スペル",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX013.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX013-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "任意のユニットに1ダメージを与える。それと同じダメージをあなたのネクサスに与える。",
+    "descriptionRaw": "任意のユニットに1ダメージを与える。それと同じダメージをあなたのネクサスに与える。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "",
+    "name": "血液奔流",
+    "cardCode": "98NX013",
+    "keywords": [
+      "ファスト"
+    ],
+    "keywordRefs": [
+      "Fast"
+    ],
+    "spellSpeed": "ファスト",
+    "spellSpeedRef": "Fast",
+    "rarity": "レア",
+    "rarityRef": "Rare",
+    "subtypes": [],
+    "supertype": "",
+    "type": "スペル",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "コモンオンリー",
+      "エターナル",
+      "イーブンコスト",
+      "シングルトン",
+      "スタンダード"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX010.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX010-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "あなたのネクサスに10ダメージを与える。\r\nカードを1枚引き、このラウンド中そのコストを4減少させる。",
+    "descriptionRaw": "あなたのネクサスに10ダメージを与える。\r\nカードを1枚引き、このラウンド中そのコストを4減少させる。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "",
+    "name": "真紅の取引",
+    "cardCode": "98NX010",
+    "keywords": [
+      "ファスト"
+    ],
+    "keywordRefs": [
+      "Fast"
+    ],
+    "spellSpeed": "ファスト",
+    "spellSpeedRef": "Fast",
+    "rarity": "レア",
+    "rarityRef": "Rare",
+    "subtypes": [],
+    "supertype": "",
+    "type": "スペル",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "コモンオンリー",
+      "エターナル",
+      "イーブンコスト",
+      "シングルトン",
+      "スタンダード"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX008-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 2,
+    "cost": 2,
+    "health": 2,
+    "description": "<link=vocab.Attack><style=Vocab>アタック</style></link>: 敵後列の<link=vocab.Strongest><style=Vocab>最も強い</style></link>ユニットを<link=keyword.Stun><sprite name=Stunned><style=Keyword>スタン</style></link>させる。",
+    "descriptionRaw": "アタック: 敵後列の最も強いユニットをスタンさせる。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "アンベッサ・メダルダの戦団の中で、リクタスほど強さの原理を体現した者はいなかった。彼は将軍の信頼に値することを繰り返し証明した。",
+    "artistName": "Envar Studio",
+    "name": "リクタス",
+    "cardCode": "98NX008",
+    "keywords": [],
+    "keywordRefs": [],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "レア",
+    "rarityRef": "Rare",
+    "subtypes": [],
+    "supertype": "",
+    "type": "ユニット",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX004-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 6,
+    "health": 0,
+    "description": "味方1体が敵1体を<link=vocab.Strike><style=Vocab>ストライク</style></link>する。相手が力尽きた場合、<link=vocab.Rally><style=Vocab>奮起</style></link>する。 ",
+    "descriptionRaw": "味方1体が敵1体をストライクする。相手が力尽きた場合、奮起する。 ",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "「十分な人数が集まると、将軍はノクサス人であることの意味を延々と説明した。その後、処刑が始まり…そこで支配されたことに気づいた」\n- 徴兵 ヴァリスカ・トゥコ",
+    "artistName": "League of Legends",
+    "name": "公開処刑",
+    "cardCode": "98NX004",
+    "keywords": [
+      "スロウ"
+    ],
+    "keywordRefs": [
+      "Slow"
+    ],
+    "spellSpeed": "スロウ",
+    "spellSpeedRef": "Slow",
+    "rarity": "エピック",
+    "rarityRef": "Epic",
+    "subtypes": [],
+    "supertype": "",
+    "type": "スペル",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX006-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 3,
+    "health": 0,
+    "description": "敵1体を<link=keyword.Stun><sprite name=Stunned><style=Keyword>スタン</style></link>させる。すでに<link=keyword.Stun><sprite name=Stunned><style=Keyword>スタン</style></link>中の場合、代わりに6ダメージを与える。",
+    "descriptionRaw": "敵1体をスタンさせる。すでにスタン中の場合、代わりに6ダメージを与える。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "戦場に慈悲の余地などない。我らは狼のように、隙を見せた瞬間に襲いかかる。",
+    "artistName": "League of Legends",
+    "name": "サンダリングスラム",
+    "cardCode": "98NX006",
+    "keywords": [
+      "スロウ"
+    ],
+    "keywordRefs": [
+      "Slow"
+    ],
+    "spellSpeed": "スロウ",
+    "spellSpeedRef": "Slow",
+    "rarity": "コモン",
+    "rarityRef": "Common",
+    "subtypes": [],
+    "supertype": "",
+    "type": "スペル",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98NX006"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX005.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX005-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 1,
+    "health": 0,
+    "description": "敵1体を<link=keyword.Stun><sprite name=Stunned><style=Keyword>スタン</style></link>させる。手札に<link=card.create><style=AssociatedCard>サンダリングスラム</style></link>を1枚生成する。",
+    "descriptionRaw": "敵1体をスタンさせる。手札にサンダリングスラムを1枚生成する。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "砂漠の狐のように、我らは見守り、耳を傾け、距離を取る。",
+    "artistName": "League of Legends",
+    "name": "カニングスイープ",
+    "cardCode": "98NX005",
+    "keywords": [
+      "ファスト"
+    ],
+    "keywordRefs": [
+      "Fast"
+    ],
+    "spellSpeed": "ファスト",
+    "spellSpeedRef": "Fast",
+    "rarity": "コモン",
+    "rarityRef": "Common",
+    "subtypes": [],
+    "supertype": "",
+    "type": "スペル",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX009-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス",
+      "ピルトーヴァー<nobr> & ゾウン</nobr>"
+    ],
+    "regionRefs": [
+      "Noxus",
+      "PiltoverZaun"
+    ],
+    "attack": 2,
+    "cost": 1,
+    "health": 1,
+    "description": "<link=keyword.Support><style=Keyword>サポート</style></link>: このユニットがサポートする味方に1ダメージを与えることで、このユニットにこのラウンド中+1|+0と<link=keyword.Elusive><sprite name=Elusive><style=Keyword>イルーシブ</style></link>を付与する。",
+    "descriptionRaw": "サポート: このユニットがサポートする味方に1ダメージを与えることで、このユニットにこのラウンド中+1|+0とイルーシブを付与する。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "「この娘は己の役目を果たすでしょう。彼女はよく訓練されており、目的のために信念を貫きます。その狡猾さをもってすれば、狼がキラマンの純真さを喰らうことになるでしょう」\n- アンベッサ・メダルダ",
+    "artistName": "Envar Studio",
+    "name": "マディー",
+    "cardCode": "98NX009",
+    "keywords": [
+      "サポート"
+    ],
+    "keywordRefs": [
+      "Support"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "レア",
+    "rarityRef": "Rare",
+    "subtypes": [],
+    "supertype": "",
+    "type": "ユニット",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "コモンオンリー",
+      "エターナル",
+      "イーブンコスト",
+      "シングルトン",
+      "スタンダード"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX012.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NX012-full.png"
+      }
+    ],
+    "regions": [
+      "ノクサス"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "あなたのネクサスに5ダメージを与える。\r\nこのラウンド中、味方1体に<link=keyword.SpellShield><sprite name=SpellShield><style=Keyword>スペルシールド</style></link>を付与し、戦闘から除外する。",
+    "descriptionRaw": "あなたのネクサスに5ダメージを与える。\r\nこのラウンド中、味方1体にスペルシールドを付与し、戦闘から除外する。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "",
+    "name": "紅血の沼",
+    "cardCode": "98NX012",
+    "keywords": [
+      "ファスト"
+    ],
+    "keywordRefs": [
+      "Fast"
+    ],
+    "spellSpeed": "ファスト",
+    "spellSpeedRef": "Fast",
+    "rarity": "レア",
+    "rarityRef": "Rare",
+    "subtypes": [],
+    "supertype": "",
+    "type": "スペル",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "コモンオンリー",
+      "エターナル",
+      "イーブンコスト",
+      "シングルトン",
+      "スタンダード"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH010.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH010-full.png"
       }
     ],
     "regions": [
@@ -62,8 +697,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH004-full.png"
       }
     ],
     "regions": [
@@ -104,8 +739,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH002.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH002-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH002.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH002-full.png"
       }
     ],
     "regions": [
@@ -162,8 +797,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH007-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH007-full.png"
       }
     ],
     "regions": [
@@ -220,8 +855,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH011.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH011-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH011.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH011-full.png"
       }
     ],
     "regions": [
@@ -278,8 +913,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH006-full.png"
       }
     ],
     "regions": [
@@ -339,8 +974,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH001-full.png"
       }
     ],
     "regions": [
@@ -381,8 +1016,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH001T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH001T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH001T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH001T1-full.png"
       }
     ],
     "regions": [
@@ -425,8 +1060,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH008-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH008-full.png"
       }
     ],
     "regions": [
@@ -483,8 +1118,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH012.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH012-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH012.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH012-full.png"
       }
     ],
     "regions": [
@@ -541,8 +1176,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH009-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH009-full.png"
       }
     ],
     "regions": [
@@ -599,8 +1234,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH004T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH004T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH004T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH004T1-full.png"
       }
     ],
     "regions": [
@@ -641,8 +1276,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH004T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH004T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH004T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH004T2-full.png"
       }
     ],
     "regions": [
@@ -690,8 +1325,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH005.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SH005-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH005.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SH005-full.png"
       }
     ],
     "regions": [
@@ -736,8 +1371,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB030.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB030-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB030.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB030-full.png"
       }
     ],
     "regions": [
@@ -779,8 +1414,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB030T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB030T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB030T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB030T1-full.png"
       }
     ],
     "regions": [
@@ -825,8 +1460,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB030T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB030T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB030T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB030T2-full.png"
       }
     ],
     "regions": [
@@ -865,8 +1500,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB030T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB030T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB030T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB030T3-full.png"
       }
     ],
     "regions": [
@@ -910,8 +1545,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB013.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB013-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB013.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB013-full.png"
       }
     ],
     "regions": [
@@ -957,8 +1592,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB013T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB013T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB013T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB013T1-full.png"
       }
     ],
     "regions": [
@@ -1002,8 +1637,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB013T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB013T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB013T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB013T2-full.png"
       }
     ],
     "regions": [
@@ -1048,8 +1683,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB041.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB041-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB041.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB041-full.png"
       }
     ],
     "regions": [
@@ -1092,8 +1727,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB001-full.png"
       }
     ],
     "regions": [
@@ -1136,8 +1771,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB007-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB007-full.png"
       }
     ],
     "regions": [
@@ -1178,8 +1813,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB014.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB014-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB014.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB014-full.png"
       }
     ],
     "regions": [
@@ -1224,8 +1859,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB031.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB031-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB031.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB031-full.png"
       }
     ],
     "regions": [
@@ -1274,8 +1909,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB031T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB031T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB031T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB031T1-full.png"
       }
     ],
     "regions": [
@@ -1320,8 +1955,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB031T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB031T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB031T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB031T2-full.png"
       }
     ],
     "regions": [
@@ -1366,8 +2001,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB008-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB008-full.png"
       }
     ],
     "regions": [
@@ -1410,8 +2045,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB021.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB021-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB021.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB021-full.png"
       }
     ],
     "regions": [
@@ -1452,8 +2087,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB039.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB039-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB039.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB039-full.png"
       }
     ],
     "regions": [
@@ -1499,8 +2134,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB044.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB044-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB044.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB044-full.png"
       }
     ],
     "regions": [
@@ -1546,8 +2181,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB044T4.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB044T4-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB044T4.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB044T4-full.png"
       }
     ],
     "regions": [
@@ -1591,8 +2226,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB044T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB044T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB044T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB044T2-full.png"
       }
     ],
     "regions": [
@@ -1636,8 +2271,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB044T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB044T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB044T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB044T3-full.png"
       }
     ],
     "regions": [
@@ -1682,8 +2317,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB044T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB044T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB044T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB044T1-full.png"
       }
     ],
     "regions": [
@@ -1726,8 +2361,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB035.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB035-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB035.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB035-full.png"
       }
     ],
     "regions": [
@@ -1770,8 +2405,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB016.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB016-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB016.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB016-full.png"
       }
     ],
     "regions": [
@@ -1812,8 +2447,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB027.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB027-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB027.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB027-full.png"
       }
     ],
     "regions": [
@@ -1852,8 +2487,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB011.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB011-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB011.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB011-full.png"
       }
     ],
     "regions": [
@@ -1890,8 +2525,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB043.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB043-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB043.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB043-full.png"
       }
     ],
     "regions": [
@@ -1936,8 +2571,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB020.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB020-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB020.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB020-full.png"
       }
     ],
     "regions": [
@@ -1984,8 +2619,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB020T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB020T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB020T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB020T2-full.png"
       }
     ],
     "regions": [
@@ -2031,8 +2666,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB020T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB020T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB020T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB020T1-full.png"
       }
     ],
     "regions": [
@@ -2076,8 +2711,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB020T4.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB020T4-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB020T4.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB020T4-full.png"
       }
     ],
     "regions": [
@@ -2121,8 +2756,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB020T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB020T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB020T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB020T3-full.png"
       }
     ],
     "regions": [
@@ -2165,8 +2800,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB012.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB012-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB012.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB012-full.png"
       }
     ],
     "regions": [
@@ -2207,8 +2842,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB033.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB033-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB033.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB033-full.png"
       }
     ],
     "regions": [
@@ -2247,8 +2882,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB025.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB025-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB025.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB025-full.png"
       }
     ],
     "regions": [
@@ -2289,8 +2924,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB046.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB046-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB046.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB046-full.png"
       }
     ],
     "regions": [
@@ -2330,8 +2965,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB037.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB037-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB037.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB037-full.png"
       }
     ],
     "regions": [
@@ -2373,8 +3008,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB037T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB037T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB037T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB037T1-full.png"
       }
     ],
     "regions": [
@@ -2416,8 +3051,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB037T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB037T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB037T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB037T2-full.png"
       }
     ],
     "regions": [
@@ -2458,8 +3093,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB032.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB032-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB032.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB032-full.png"
       }
     ],
     "regions": [
@@ -2500,8 +3135,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB004-full.png"
       }
     ],
     "regions": [
@@ -2540,8 +3175,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB017.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB017-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB017.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB017-full.png"
       }
     ],
     "regions": [
@@ -2578,8 +3213,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB042.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB042-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB042.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB042-full.png"
       }
     ],
     "regions": [
@@ -2620,8 +3255,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB024.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB024-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB024.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB024-full.png"
       }
     ],
     "regions": [
@@ -2658,8 +3293,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB036.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB036-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB036.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB036-full.png"
       }
     ],
     "regions": [
@@ -2700,8 +3335,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB045.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB045-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB045.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB045-full.png"
       }
     ],
     "regions": [
@@ -2746,8 +3381,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB006-full.png"
       }
     ],
     "regions": [
@@ -2788,8 +3423,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB018.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB018-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB018.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB018-full.png"
       }
     ],
     "regions": [
@@ -2830,8 +3465,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB026.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB026-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB026.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB026-full.png"
       }
     ],
     "regions": [
@@ -2874,8 +3509,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB012T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB012T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB012T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB012T2-full.png"
       }
     ],
     "regions": [
@@ -2918,8 +3553,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB012T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB012T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB012T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB012T1-full.png"
       }
     ],
     "regions": [
@@ -2960,8 +3595,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB019.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB019-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB019.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB019-full.png"
       }
     ],
     "regions": [
@@ -3002,8 +3637,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB040.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB040-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB040.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB040-full.png"
       }
     ],
     "regions": [
@@ -3044,8 +3679,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB010.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB010-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB010.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB010-full.png"
       }
     ],
     "regions": [
@@ -3088,8 +3723,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB002.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB002-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB002.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB002-full.png"
       }
     ],
     "regions": [
@@ -3128,8 +3763,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB010T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB010T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB010T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB010T2-full.png"
       }
     ],
     "regions": [
@@ -3170,8 +3805,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB010T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB010T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB010T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB010T1-full.png"
       }
     ],
     "regions": [
@@ -3212,8 +3847,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB019T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB019T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB019T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB019T2-full.png"
       }
     ],
     "regions": [
@@ -3254,8 +3889,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB019T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB019T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB019T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB019T1-full.png"
       }
     ],
     "regions": [
@@ -3296,8 +3931,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB009-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB009-full.png"
       }
     ],
     "regions": [
@@ -3336,8 +3971,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB025T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB025T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB025T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB025T2-full.png"
       }
     ],
     "regions": [
@@ -3380,8 +4015,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB047.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB047-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB047.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB047-full.png"
       }
     ],
     "regions": [
@@ -3422,8 +4057,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB040T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB040T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB040T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB040T1-full.png"
       }
     ],
     "regions": [
@@ -3464,8 +4099,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB040T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB040T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB040T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB040T2-full.png"
       }
     ],
     "regions": [
@@ -3506,8 +4141,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB038.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB038-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB038.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB038-full.png"
       }
     ],
     "regions": [
@@ -3544,8 +4179,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB015.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB015-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB015.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB015-full.png"
       }
     ],
     "regions": [
@@ -3586,8 +4221,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SB003-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SB003-full.png"
       }
     ],
     "regions": [
@@ -3632,8 +4267,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BW003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BW003-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BW003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BW003-full.png"
       }
     ],
     "regions": [
@@ -3674,8 +4309,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BW004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BW004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BW004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BW004-full.png"
       }
     ],
     "regions": [
@@ -3716,8 +4351,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BW005.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BW005-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BW005.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BW005-full.png"
       }
     ],
     "regions": [
@@ -3758,8 +4393,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BW002.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BW002-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BW002.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BW002-full.png"
       }
     ],
     "regions": [
@@ -3800,8 +4435,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BW006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BW006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BW006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BW006-full.png"
       }
     ],
     "regions": [
@@ -3842,8 +4477,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ015.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ015-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ015.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ015-full.png"
       }
     ],
     "regions": [
@@ -3894,8 +4529,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ007-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ007-full.png"
       }
     ],
     "regions": [
@@ -3932,8 +4567,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ005.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ005-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ005.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ005-full.png"
       }
     ],
     "regions": [
@@ -3978,8 +4613,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ006-full.png"
       }
     ],
     "regions": [
@@ -4022,8 +4657,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ006T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ006T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ006T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ006T2-full.png"
       }
     ],
     "regions": [
@@ -4067,8 +4702,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ006T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ006T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ006T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ006T3-full.png"
       }
     ],
     "regions": [
@@ -4113,8 +4748,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ006T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ006T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ006T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ006T1-full.png"
       }
     ],
     "regions": [
@@ -4160,8 +4795,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ001-full.png"
       }
     ],
     "regions": [
@@ -4200,8 +4835,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ001T4.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ001T4-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ001T4.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ001T4-full.png"
       }
     ],
     "regions": [
@@ -4245,8 +4880,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ001T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ001T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ001T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ001T2-full.png"
       }
     ],
     "regions": [
@@ -4292,8 +4927,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ001T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ001T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ001T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ001T1-full.png"
       }
     ],
     "regions": [
@@ -4334,8 +4969,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ004-full.png"
       }
     ],
     "regions": [
@@ -4378,8 +5013,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ008-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ008-full.png"
       }
     ],
     "regions": [
@@ -4420,8 +5055,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ009-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ009-full.png"
       }
     ],
     "regions": [
@@ -4462,8 +5097,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ014.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ014-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ014.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ014-full.png"
       }
     ],
     "regions": [
@@ -4514,8 +5149,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ013.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98PZ013-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ013.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98PZ013-full.png"
       }
     ],
     "regions": [
@@ -4569,418 +5204,11 @@
   },
   {
     "associatedCards": [],
-    "associatedCardRefs": [
-      "98NX003T1",
-      "98NX003T2",
-      "04NX022T1"
-    ],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX003-full.png"
-      }
-    ],
-    "regions": [
-      "ノクサス"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 5,
-    "cost": 4,
-    "health": 3,
-    "description": "各ラウンドでこのユニットが初めて敵をキルする時、手札に<link=card.create><style=AssociatedCard>闇夜の襲撃</style></link>を1枚生成する。",
-    "descriptionRaw": "各ラウンドでこのユニットが初めて敵をキルする時、手札に闇夜の襲撃を1枚生成する。",
-    "levelupDescription": "あなたが合計5回以上アタックした時<style=Variable></style>。",
-    "levelupDescriptionRaw": "あなたが合計5回以上アタックした時。",
-    "flavorText": "「あんたの言うとおりだ！メダルダ将軍は俺のことを戦士としても、戦略家としても尊敬しちゃいない！昇進しようと努力したのによ。目にもの見せてやるぜ！」\n- 名もなきノクサス兵士(死亡したと思われる)",
-    "artistName": "Envar Studio",
-    "name": "アンベッサ",
-    "cardCode": "98NX003",
-    "keywords": [
-      "チャレンジャー",
-      "バリア"
-    ],
-    "keywordRefs": [
-      "Challenger",
-      "Barrier"
-    ],
-    "spellSpeed": "",
-    "spellSpeedRef": "",
-    "rarity": "チャンピオン",
-    "rarityRef": "Champion",
-    "subtypes": [],
-    "supertype": "チャンピオン",
-    "type": "ユニット",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [
-      "98NX003",
-      "98NX003T1"
-    ],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX003T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX003T2-full.png"
-      }
-    ],
-    "regions": [
-      "ノクサス"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 0,
-    "cost": 6,
-    "health": 0,
-    "description": "味方1体が敵1体を<link=vocab.Strike><style=Vocab>ストライク</style></link>する。相手が力尽きた場合、<link=vocab.Rally><style=Vocab>奮起</style></link>する。\r\nデッキに<link=card.level1><style=AssociatedCard>アンベッサ</style></link>を1枚生成する。",
-    "descriptionRaw": "味方1体が敵1体をストライクする。相手が力尽きた場合、奮起する。\r\nデッキにアンベッサを1枚生成する。",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "「十分な人数が集まると、将軍はノクサス人であることの意味を延々と説明した。その後、処刑が始まり…そこで支配されたことに気づいた」\n- 徴兵 ヴァリスカ・トゥコ",
-    "artistName": "League of Legends",
-    "name": "アンベッサの公開処刑",
-    "cardCode": "98NX003T2",
-    "keywords": [
-      "スロウ"
-    ],
-    "keywordRefs": [
-      "Slow"
-    ],
-    "spellSpeed": "スロウ",
-    "spellSpeedRef": "Slow",
-    "rarity": "なし",
-    "rarityRef": "None",
-    "subtypes": [],
-    "supertype": "チャンピオン",
-    "type": "スペル",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [
-      "98NX003",
-      "98NX003T2",
-      "04NX022T1"
-    ],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX003T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX003T1-full.png"
-      }
-    ],
-    "regions": [
-      "ノクサス"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 6,
-    "cost": 4,
-    "health": 4,
-    "description": "各ラウンドでこのユニットが初めて敵をキルする時、<link=vocab.Rally><style=Vocab>奮起</style></link>する。",
-    "descriptionRaw": "各ラウンドでこのユニットが初めて敵をキルする時、奮起する。",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "「実は…あんたの言うとおりに、メダルダ将軍に意見を主張したんだ。すると『お前は消耗品だ』『ただの駒にすぎん』『私の時間を無駄にするなら死んでもらう』と言われたよ。だから、頭を下げることにするよ…頭があるうちはな」\n- 名もなきノクサス兵 (死亡したと思われる)",
-    "artistName": "Envar Studio",
-    "name": "アンベッサ",
-    "cardCode": "98NX003T1",
-    "keywords": [
-      "チャレンジャー",
-      "バリア"
-    ],
-    "keywordRefs": [
-      "Challenger",
-      "Barrier"
-    ],
-    "spellSpeed": "",
-    "spellSpeedRef": "",
-    "rarity": "チャンピオン",
-    "rarityRef": "Champion",
-    "subtypes": [],
-    "supertype": "チャンピオン",
-    "type": "ユニット",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX007-full.png"
-      }
-    ],
-    "regions": [
-      "ノクサス"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 0,
-    "cost": 4,
-    "health": 0,
-    "description": "味方のフォロワー1体とまったく同じコピーを1体召喚する。",
-    "descriptionRaw": "味方のフォロワー1体とまったく同じコピーを1体召喚する。",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "「あなたは最高の栄誉、ノクサスに仕えるために選ばれました。あなたは帝国に誇りをもたらし、英雄として一生を終えるでしょう」\n- ノクサスの徴兵通知",
-    "artistName": "Wild Blue",
-    "name": "徴兵",
-    "cardCode": "98NX007",
-    "keywords": [
-      "スロウ"
-    ],
-    "keywordRefs": [
-      "Slow"
-    ],
-    "spellSpeed": "スロウ",
-    "spellSpeedRef": "Slow",
-    "rarity": "エピック",
-    "rarityRef": "Epic",
-    "subtypes": [],
-    "supertype": "",
-    "type": "スペル",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX008-full.png"
-      }
-    ],
-    "regions": [
-      "ノクサス"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 2,
-    "cost": 2,
-    "health": 2,
-    "description": "<link=vocab.Attack><style=Vocab>アタック</style></link>: 敵後列の<link=vocab.Strongest><style=Vocab>最も強い</style></link>ユニットを<link=keyword.Stun><sprite name=Stunned><style=Keyword>スタン</style></link>させる。",
-    "descriptionRaw": "アタック: 敵後列の最も強いユニットをスタンさせる。",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "アンベッサ・メダルダの戦団の中で、リクタスほど強さの原理を体現した者はいなかった。彼は将軍の信頼に値することを繰り返し証明した。",
-    "artistName": "Envar Studio",
-    "name": "リクタス",
-    "cardCode": "98NX008",
-    "keywords": [],
-    "keywordRefs": [],
-    "spellSpeed": "",
-    "spellSpeedRef": "",
-    "rarity": "レア",
-    "rarityRef": "Rare",
-    "subtypes": [],
-    "supertype": "",
-    "type": "ユニット",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX004-full.png"
-      }
-    ],
-    "regions": [
-      "ノクサス"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 0,
-    "cost": 6,
-    "health": 0,
-    "description": "味方1体が敵1体を<link=vocab.Strike><style=Vocab>ストライク</style></link>する。相手が力尽きた場合、<link=vocab.Rally><style=Vocab>奮起</style></link>する。 ",
-    "descriptionRaw": "味方1体が敵1体をストライクする。相手が力尽きた場合、奮起する。 ",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "「十分な人数が集まると、将軍はノクサス人であることの意味を延々と説明した。その後、処刑が始まり…そこで支配されたことに気づいた」\n- 徴兵 ヴァリスカ・トゥコ",
-    "artistName": "League of Legends",
-    "name": "公開処刑",
-    "cardCode": "98NX004",
-    "keywords": [
-      "スロウ"
-    ],
-    "keywordRefs": [
-      "Slow"
-    ],
-    "spellSpeed": "スロウ",
-    "spellSpeedRef": "Slow",
-    "rarity": "エピック",
-    "rarityRef": "Epic",
-    "subtypes": [],
-    "supertype": "",
-    "type": "スペル",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX006-full.png"
-      }
-    ],
-    "regions": [
-      "ノクサス"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 0,
-    "cost": 3,
-    "health": 0,
-    "description": "敵1体を<link=keyword.Stun><sprite name=Stunned><style=Keyword>スタン</style></link>させる。すでに<link=keyword.Stun><sprite name=Stunned><style=Keyword>スタン</style></link>中の場合、代わりに6ダメージを与える。",
-    "descriptionRaw": "敵1体をスタンさせる。すでにスタン中の場合、代わりに6ダメージを与える。",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "戦場に慈悲の余地などない。我らは狼のように、隙を見せた瞬間に襲いかかる。",
-    "artistName": "League of Legends",
-    "name": "サンダリングスラム",
-    "cardCode": "98NX006",
-    "keywords": [
-      "スロウ"
-    ],
-    "keywordRefs": [
-      "Slow"
-    ],
-    "spellSpeed": "スロウ",
-    "spellSpeedRef": "Slow",
-    "rarity": "コモン",
-    "rarityRef": "Common",
-    "subtypes": [],
-    "supertype": "",
-    "type": "スペル",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [
-      "98NX006"
-    ],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX005.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX005-full.png"
-      }
-    ],
-    "regions": [
-      "ノクサス"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 0,
-    "cost": 1,
-    "health": 0,
-    "description": "敵1体を<link=keyword.Stun><sprite name=Stunned><style=Keyword>スタン</style></link>させる。手札に<link=card.create><style=AssociatedCard>サンダリングスラム</style></link>を1枚生成する。",
-    "descriptionRaw": "敵1体をスタンさせる。手札にサンダリングスラムを1枚生成する。",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "砂漠の狐のように、我らは見守り、耳を傾け、距離を取る。",
-    "artistName": "League of Legends",
-    "name": "カニングスイープ",
-    "cardCode": "98NX005",
-    "keywords": [
-      "ファスト"
-    ],
-    "keywordRefs": [
-      "Fast"
-    ],
-    "spellSpeed": "ファスト",
-    "spellSpeedRef": "Fast",
-    "rarity": "コモン",
-    "rarityRef": "Common",
-    "subtypes": [],
-    "supertype": "",
-    "type": "スペル",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NX009-full.png"
-      }
-    ],
-    "regions": [
-      "ノクサス",
-      "ピルトーヴァー<nobr> & ゾウン</nobr>"
-    ],
-    "regionRefs": [
-      "Noxus",
-      "PiltoverZaun"
-    ],
-    "attack": 2,
-    "cost": 1,
-    "health": 1,
-    "description": "<link=keyword.Support><style=Keyword>サポート</style></link>: このユニットがサポートする味方に1ダメージを与えることで、このユニットにこのラウンド中+1|+0と<link=keyword.Elusive><sprite name=Elusive><style=Keyword>イルーシブ</style></link>を付与する。",
-    "descriptionRaw": "サポート: このユニットがサポートする味方に1ダメージを与えることで、このユニットにこのラウンド中+1|+0とイルーシブを付与する。",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "「この娘は己の役目を果たすでしょう。彼女はよく訓練されており、目的のために信念を貫きます。その狡猾さをもってすれば、狼がキラマンの純真さを喰らうことになるでしょう」\n- アンベッサ・メダルダ",
-    "artistName": "Envar Studio",
-    "name": "マディー",
-    "cardCode": "98NX009",
-    "keywords": [
-      "サポート"
-    ],
-    "keywordRefs": [
-      "Support"
-    ],
-    "spellSpeed": "",
-    "spellSpeedRef": "",
-    "rarity": "レア",
-    "rarityRef": "Rare",
-    "subtypes": [],
-    "supertype": "",
-    "type": "ユニット",
-    "collectible": false,
-    "set": "Tpoc",
-    "formats": [
-      "コモンオンリー",
-      "エターナル",
-      "イーブンコスト",
-      "シングルトン",
-      "スタンダード"
-    ],
-    "formatRefs": [
-      "client_Formats_CommonsOnly_name",
-      "client_Formats_Eternal_name",
-      "client_Formats_EvenCostCards_name",
-      "client_Deckbuilder_RulesFilters_Singleton",
-      "client_Formats_Standard_name"
-    ]
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU015.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU015-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU015.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU015-full.png"
       }
     ],
     "regions": [
@@ -5021,8 +5249,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU007-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU007-full.png"
       }
     ],
     "regions": [
@@ -5065,8 +5293,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU014.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU014-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU014.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU014-full.png"
       }
     ],
     "regions": [
@@ -5103,8 +5331,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU006-full.png"
       }
     ],
     "regions": [
@@ -5147,8 +5375,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU009-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU009-full.png"
       }
     ],
     "regions": [
@@ -5191,8 +5419,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU003-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU003-full.png"
       }
     ],
     "regions": [
@@ -5233,8 +5461,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU005.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU005-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU005.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU005-full.png"
       }
     ],
     "regions": [
@@ -5281,8 +5509,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU004-full.png"
       }
     ],
     "regions": [
@@ -5323,8 +5551,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU004T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU004T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU004T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU004T3-full.png"
       }
     ],
     "regions": [
@@ -5369,8 +5597,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU004T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU004T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU004T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU004T1-full.png"
       }
     ],
     "regions": [
@@ -5414,8 +5642,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU004T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU004T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU004T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU004T2-full.png"
       }
     ],
     "regions": [
@@ -5456,8 +5684,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU001-full.png"
       }
     ],
     "regions": [
@@ -5498,8 +5726,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU011.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU011-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU011.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU011-full.png"
       }
     ],
     "regions": [
@@ -5554,8 +5782,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU008-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU008-full.png"
       }
     ],
     "regions": [
@@ -5598,8 +5826,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU010.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU010-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU010.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU010-full.png"
       }
     ],
     "regions": [
@@ -5642,8 +5870,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU016.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98RU016-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU016.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98RU016-full.png"
       }
     ],
     "regions": [
@@ -5684,8 +5912,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI003-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI003-full.png"
       }
     ],
     "regions": [
@@ -5726,8 +5954,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI002.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI002-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI002.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI002-full.png"
       }
     ],
     "regions": [
@@ -5768,8 +5996,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI002T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI002T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI002T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI002T1-full.png"
       }
     ],
     "regions": [
@@ -5824,8 +6052,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI002T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI002T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI002T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI002T2-full.png"
       }
     ],
     "regions": [
@@ -5880,8 +6108,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI008-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI008-full.png"
       }
     ],
     "regions": [
@@ -5936,8 +6164,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI007-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI007-full.png"
       }
     ],
     "regions": [
@@ -5992,8 +6220,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98SI006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98SI006-full.png"
       }
     ],
     "regions": [
@@ -6048,8 +6276,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98DE004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98DE004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98DE004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98DE004-full.png"
       }
     ],
     "regions": [
@@ -6106,8 +6334,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98DE001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98DE001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98DE001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98DE001-full.png"
       }
     ],
     "regions": [
@@ -6148,8 +6376,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR003-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR003-full.png"
       }
     ],
     "regions": [
@@ -6190,8 +6418,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR016.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR016-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR016.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR016-full.png"
       }
     ],
     "regions": [
@@ -6228,8 +6456,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR019.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR019-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR019.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR019-full.png"
       }
     ],
     "regions": [
@@ -6271,8 +6499,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR028.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR028-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR028.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR028-full.png"
       }
     ],
     "regions": [
@@ -6321,8 +6549,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR028T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR028T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR028T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR028T2-full.png"
       }
     ],
     "regions": [
@@ -6377,8 +6605,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR028T4.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR028T4-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR028T4.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR028T4-full.png"
       }
     ],
     "regions": [
@@ -6433,8 +6661,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR028T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR028T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR028T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR028T1-full.png"
       }
     ],
     "regions": [
@@ -6489,8 +6717,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR028T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR028T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR028T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR028T3-full.png"
       }
     ],
     "regions": [
@@ -6549,8 +6777,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR021.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR021-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR021.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR021-full.png"
       }
     ],
     "regions": [
@@ -6591,12 +6819,321 @@
   {
     "associatedCards": [],
     "associatedCardRefs": [
+      "98FR029T4",
+      "04FR005T4",
+      "04FR001T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR029.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR029-full.png"
+      }
+    ],
+    "regions": [
+      "フレヨルド"
+    ],
+    "regionRefs": [
+      "Freljord"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "I-II: ランドマーク1枚を0まで<link=vocab.Advance><style=Vocab>進行</style></link>させるか、<link=card.thrall><style=AssociatedCard>フロストガードの奴隷兵</style></link>と<link=vocab.Strongest><style=Vocab>最も強い</style></link>敵が互いにストライクする。\r\nIII: 手札の<link=card.self><style=AssociatedCard>ウォッチャー</style></link>1枚を指定する。そのステータスを3倍にして、<link=keyword.Overwhelm><sprite name=Overwhelm><style=Keyword>オーバーパワー</style></link>と「<link=vocab.Play><style=Vocab>プレイ</style></link>: このユニットがトークンなしでアタックを開始する」を付与する。",
+    "descriptionRaw": "I-II: ランドマーク1枚を0まで進行させるか、フロストガードの奴隷兵と最も強い敵が互いにストライクする。\r\nIII: 手札のウォッチャー1枚を指定する。そのステータスを3倍にして、オーバーパワーと「プレイ: このユニットがトークンなしでアタックを開始する」を付与する。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "Wild Blue",
+    "name": "ジ・エンド",
+    "cardCode": "98FR029",
+    "keywords": [
+      "ランドマーク"
+    ],
+    "keywordRefs": [
+      "LandmarkVisualOnly"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "エピック",
+    "rarityRef": "Epic",
+    "subtypes": [
+      "ストーリー"
+    ],
+    "supertype": "",
+    "type": "ランドマーク",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "コモンオンリー",
+      "エターナル",
+      "イーブンコスト",
+      "シングルトン",
+      "スタンダード"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98FR029",
+      "98FR029T2",
+      "04FR001T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR029T4.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR029T4-full.png"
+      }
+    ],
+    "regions": [
+      "フレヨルド"
+    ],
+    "regionRefs": [
+      "Freljord"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "ランドマーク1枚を0まで<link=vocab.Advance><style=Vocab>進行</style></link>させるか、<link=card.thrall><style=AssociatedCard>フロストガードの奴隷兵</style></link>と<link=vocab.Strongest><style=Vocab>最も強い</style></link>敵が互いにストライクする。",
+    "descriptionRaw": "ランドマーク1枚を0まで進行させるか、フロストガードの奴隷兵と最も強い敵が互いにストライクする。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "Wild Blue",
+    "name": "抗えぬ結末",
+    "cardCode": "98FR029T4",
+    "keywords": [
+      "スキル",
+      "フォーカス"
+    ],
+    "keywordRefs": [
+      "Skill",
+      "Focus"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "コモン",
+    "rarityRef": "Common",
+    "subtypes": [],
+    "supertype": "",
+    "type": "スキル",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "コモンオンリー",
+      "エターナル",
+      "イーブンコスト",
+      "シングルトン",
+      "スタンダード"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98FR029T4",
+      "04FR005T4",
+      "04FR001T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR029T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR029T2-full.png"
+      }
+    ],
+    "regions": [
+      "フレヨルド"
+    ],
+    "regionRefs": [
+      "Freljord"
+    ],
+    "attack": 0,
+    "cost": 8,
+    "health": 0,
+    "description": "I-II: ランドマーク1枚を0まで<link=vocab.Advance><style=Vocab>進行</style></link>させるか、<link=card.thrall><style=AssociatedCard>フロストガードの奴隷兵</style></link>と<link=vocab.Strongest><style=Vocab>最も強い</style></link>敵が互いにストライクする。\r\nIII: 手札の<link=card.self><style=AssociatedCard>ウォッチャー</style></link>1枚を指定する。そのステータスを3倍にして、<link=keyword.Overwhelm><sprite name=Overwhelm><style=Keyword>オーバーパワー</style></link>と「<link=vocab.Play><style=Vocab>プレイ</style></link>: このユニットがトークンなしでアタックを開始する」を付与する。",
+    "descriptionRaw": "I-II: ランドマーク1枚を0まで進行させるか、フロストガードの奴隷兵と最も強い敵が互いにストライクする。\r\nIII: 手札のウォッチャー1枚を指定する。そのステータスを3倍にして、オーバーパワーと「プレイ: このユニットがトークンなしでアタックを開始する」を付与する。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "Wild Blue",
+    "name": "ジ・エンド",
+    "cardCode": "98FR029T2",
+    "keywords": [
+      "ランドマーク"
+    ],
+    "keywordRefs": [
+      "LandmarkVisualOnly"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "なし",
+    "rarityRef": "None",
+    "subtypes": [
+      "ストーリー"
+    ],
+    "supertype": "",
+    "type": "ランドマーク",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "コモンオンリー",
+      "エターナル",
+      "イーブンコスト",
+      "シングルトン",
+      "スタンダード"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98FR029T3",
+      "04FR005T4",
+      "04FR001T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR029T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR029T1-full.png"
+      }
+    ],
+    "regions": [
+      "フレヨルド"
+    ],
+    "regionRefs": [
+      "Freljord"
+    ],
+    "attack": 0,
+    "cost": 8,
+    "health": 0,
+    "description": "I-II: ランドマーク1枚を0まで<link=vocab.Advance><style=Vocab>進行</style></link>させるか、<link=card.thrall><style=AssociatedCard>フロストガードの奴隷兵</style></link>と<link=vocab.Strongest><style=Vocab>最も強い</style></link>敵が互いにストライクする。\r\nIII: 手札の<link=card.self><style=AssociatedCard>ウォッチャー</style></link>1枚を指定する。そのステータスを3倍にして、<link=keyword.Overwhelm><sprite name=Overwhelm><style=Keyword>オーバーパワー</style></link>と「<link=vocab.Play><style=Vocab>プレイ</style></link>: このユニットがトークンなしでアタックを開始する」を付与する。",
+    "descriptionRaw": "I-II: ランドマーク1枚を0まで進行させるか、フロストガードの奴隷兵と最も強い敵が互いにストライクする。\r\nIII: 手札のウォッチャー1枚を指定する。そのステータスを3倍にして、オーバーパワーと「プレイ: このユニットがトークンなしでアタックを開始する」を付与する。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "Wild Blue",
+    "name": "ジ・エンド",
+    "cardCode": "98FR029T1",
+    "keywords": [
+      "ランドマーク"
+    ],
+    "keywordRefs": [
+      "LandmarkVisualOnly"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "なし",
+    "rarityRef": "None",
+    "subtypes": [
+      "ストーリー"
+    ],
+    "supertype": "",
+    "type": "ランドマーク",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "コモンオンリー",
+      "エターナル",
+      "イーブンコスト",
+      "シングルトン",
+      "スタンダード"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "04FR005T4",
+      "98FR029T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR029T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR029T3-full.png"
+      }
+    ],
+    "regions": [
+      "フレヨルド"
+    ],
+    "regionRefs": [
+      "Freljord"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "手札の<link=card.self><style=AssociatedCard>ウォッチャー</style></link>1枚を指定する。そのステータスを3倍にして、<link=keyword.Overwhelm><sprite name=Overwhelm><style=Keyword>オーバーパワー</style></link>と「<link=vocab.Play><style=Vocab>プレイ</style></link>: このユニットがトークンなしでアタックを開始する」を付与する。",
+    "descriptionRaw": "手札のウォッチャー1枚を指定する。そのステータスを3倍にして、オーバーパワーと「プレイ: このユニットがトークンなしでアタックを開始する」を付与する。",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "Wild Blue",
+    "name": "交渉結果",
+    "cardCode": "98FR029T3",
+    "keywords": [
+      "スキル",
+      "フォーカス"
+    ],
+    "keywordRefs": [
+      "Skill",
+      "Focus"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "コモン",
+    "rarityRef": "Common",
+    "subtypes": [],
+    "supertype": "",
+    "type": "スキル",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "コモンオンリー",
+      "エターナル",
+      "イーブンコスト",
+      "シングルトン",
+      "スタンダード"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
       "98FR025"
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR024.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR024-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR024.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR024-full.png"
       }
     ],
     "regions": [
@@ -6637,8 +7174,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR020.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR020-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR020.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR020-full.png"
       }
     ],
     "regions": [
@@ -6685,8 +7222,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR021T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR021T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR021T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR021T2-full.png"
       }
     ],
     "regions": [
@@ -6731,8 +7268,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR021T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR021T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR021T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR021T1-full.png"
       }
     ],
     "regions": [
@@ -6779,8 +7316,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR025.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR025-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR025.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR025-full.png"
       }
     ],
     "regions": [
@@ -6823,8 +7360,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR017.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR017-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR017.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR017-full.png"
       }
     ],
     "regions": [
@@ -6861,8 +7398,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR018.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR018-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR018.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR018-full.png"
       }
     ],
     "regions": [
@@ -6903,8 +7440,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR022.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR022-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR022.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR022-full.png"
       }
     ],
     "regions": [
@@ -6945,8 +7482,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR023.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98FR023-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR023.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98FR023-full.png"
       }
     ],
     "regions": [
@@ -6987,8 +7524,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BC001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98BC001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BC001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98BC001-full.png"
       }
     ],
     "regions": [
@@ -7031,8 +7568,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98MT009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98MT009-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98MT009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98MT009-full.png"
       }
     ],
     "regions": [
@@ -7087,8 +7624,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98IO063.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98IO063-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98IO063.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98IO063-full.png"
       }
     ],
     "regions": [
@@ -7143,8 +7680,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NE001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/ja_jp/img/cards/98NE001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NE001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/ja_jp/img/cards/98NE001-full.png"
       }
     ],
     "regions": [
