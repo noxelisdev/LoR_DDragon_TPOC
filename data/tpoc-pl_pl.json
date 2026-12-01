@@ -1,11 +1,646 @@
 [
   {
     "associatedCards": [],
+    "associatedCardRefs": [
+      "98NX013",
+      "98NX012",
+      "98NX010"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX011.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX011-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "Zagraj: <link=card.cardA><style=AssociatedCard>Przypływ Krwi</style></link>, <link=card.cardB><style=AssociatedCard>Kałuża Krwi</style></link> lub <link=card.cardC><style=AssociatedCard>Szkarłatna Umowa</style></link>.",
+    "descriptionRaw": "Zagraj: Przypływ Krwi, Kałuża Krwi lub Szkarłatna Umowa.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "SIXMOREVODKA",
+    "name": "Hemomancja",
+    "cardCode": "98NX011",
+    "keywords": [
+      "Szybkie"
+    ],
+    "keywordRefs": [
+      "Fast"
+    ],
+    "spellSpeed": "Szybkie",
+    "spellSpeedRef": "Fast",
+    "rarity": "Brak",
+    "rarityRef": "None",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Zaklęcie",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "Tylko zwykłe",
+      "Wieczność",
+      "Karty o parzystym koszcie",
+      "Pojedynczy",
+      "Standardowy"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98NX003T1",
+      "98NX003T2",
+      "04NX022T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX003-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 5,
+    "cost": 4,
+    "health": 3,
+    "description": "W każdej rundzie, gdy po raz pierwszy zabiję wroga, stwórz w ręce kartę <link=card.create><style=AssociatedCard>Najazd o Północy</style></link>.",
+    "descriptionRaw": "W każdej rundzie, gdy po raz pierwszy zabiję wroga, stwórz w ręce kartę Najazd o Północy.",
+    "levelupDescription": "Zaatakowano 5+ razy. <style=Variable></style>",
+    "levelupDescriptionRaw": "Zaatakowano 5+ razy. ",
+    "flavorText": "„Masz rację! Generał Medarda nie szanuje mnie ani jako wojownika, ani jako stratega! Zapracowałem na awans. Czas jej wszystko wygarnąć!” <br>– Bezimienny żołnierz z Noxusu (uznany za zmarłego)",
+    "artistName": "Envar Studio",
+    "name": "Ambessa",
+    "cardCode": "98NX003",
+    "keywords": [
+      "Wyzwanie",
+      "Bariera"
+    ],
+    "keywordRefs": [
+      "Challenger",
+      "Barrier"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "Bohater",
+    "rarityRef": "Champion",
+    "subtypes": [],
+    "supertype": "Bohater",
+    "type": "Jednostka",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98NX003",
+      "98NX003T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX003T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX003T2-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 6,
+    "health": 0,
+    "description": "Sojusznik <link=vocab.Strike><style=Vocab>uderza</style></link> wroga. Jeśli umrze, <link=vocab.Rally><style=Vocab>Zjednocz Siły</style></link>.\r\nStwórz w swojej talii kartę <link=card.level1><style=AssociatedCard>Ambessa</style></link>.",
+    "descriptionRaw": "Sojusznik uderza wroga. Jeśli umrze, Zjednocz Siły.\r\nStwórz w swojej talii kartę Ambessa.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "„Gdy dość się nas już zebrało, generał zaczęła rozprawiać o tym, co znaczy być Noxianami. Potem potoczyły się głowy... i pojęłam, że nas podbito”. <br>– Valijska Tuco, przymusowo wcielona do armii",
+    "artistName": "League of Legends",
+    "name": "Publiczna Egzekucja Ambessy",
+    "cardCode": "98NX003T2",
+    "keywords": [
+      "Powolne"
+    ],
+    "keywordRefs": [
+      "Slow"
+    ],
+    "spellSpeed": "Powolne",
+    "spellSpeedRef": "Slow",
+    "rarity": "Brak",
+    "rarityRef": "None",
+    "subtypes": [],
+    "supertype": "Bohater",
+    "type": "Zaklęcie",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98NX003",
+      "98NX003T2",
+      "04NX022T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX003T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX003T1-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 6,
+    "cost": 4,
+    "health": 4,
+    "description": "Co rundę, gdy po raz pierwszy zabiję wroga, <link=vocab.Rally><style=Vocab>Zjednocz Siły</style></link>.",
+    "descriptionRaw": "Co rundę, gdy po raz pierwszy zabiję wroga, Zjednocz Siły.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "„Cóż... Posłuchałem twojej rady i stawiłem czoła generał Medardzie. Powiedziała mi, że jestem «zbędny», «zwykłym pionkiem» i że «lepiej byłoby mi umrzeć», niż marnować jej czas. Nie będę nadstawiać karku... póki jeszcze go mam” <br>– Bezimienny żołnierz z Noxusu (uznany za zmarłego)",
+    "artistName": "Envar Studio",
+    "name": "Ambessa",
+    "cardCode": "98NX003T1",
+    "keywords": [
+      "Wyzwanie",
+      "Bariera"
+    ],
+    "keywordRefs": [
+      "Challenger",
+      "Barrier"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "Bohater",
+    "rarityRef": "Champion",
+    "subtypes": [],
+    "supertype": "Bohater",
+    "type": "Jednostka",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH010.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH010-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX007-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 4,
+    "health": 0,
+    "description": "Przywołaj dokładną kopię sprzymierzonego stronnika.",
+    "descriptionRaw": "Przywołaj dokładną kopię sprzymierzonego stronnika.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "„Dostąpiliście najwyższego zaszczytu: będziecie służyć Noxusowi. Przyniesiecie chwałę imperium i w jego imię zginiecie jako bohaterowie”. <br>– Zawiadomienie o poborze do noxiańskiej armii",
+    "artistName": "Wild Blue",
+    "name": "Pobór",
+    "cardCode": "98NX007",
+    "keywords": [
+      "Powolne"
+    ],
+    "keywordRefs": [
+      "Slow"
+    ],
+    "spellSpeed": "Powolne",
+    "spellSpeedRef": "Slow",
+    "rarity": "EPICKIE",
+    "rarityRef": "Epic",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Zaklęcie",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX013.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX013-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "Zadaj 1 pkt. obrażeń dowolnej liczbie jednostek.\r\nZadaj tyle samo obrażeń swojemu Nexusowi.",
+    "descriptionRaw": "Zadaj 1 pkt. obrażeń dowolnej liczbie jednostek.\r\nZadaj tyle samo obrażeń swojemu Nexusowi.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "",
+    "name": "Przypływ Krwi",
+    "cardCode": "98NX013",
+    "keywords": [
+      "Szybkie"
+    ],
+    "keywordRefs": [
+      "Fast"
+    ],
+    "spellSpeed": "Szybkie",
+    "spellSpeedRef": "Fast",
+    "rarity": "RZADKIE",
+    "rarityRef": "Rare",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Zaklęcie",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "Tylko zwykłe",
+      "Wieczność",
+      "Karty o parzystym koszcie",
+      "Pojedynczy",
+      "Standardowy"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX010.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX010-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "Zadaj 10 pkt. obrażeń swojemu Nexusowi.\r\nDobierz 1 kartę i zmniejsz jej koszt o 4 w tej rundzie.",
+    "descriptionRaw": "Zadaj 10 pkt. obrażeń swojemu Nexusowi.\r\nDobierz 1 kartę i zmniejsz jej koszt o 4 w tej rundzie.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "",
+    "name": "Szkarłatna Umowa",
+    "cardCode": "98NX010",
+    "keywords": [
+      "Szybkie"
+    ],
+    "keywordRefs": [
+      "Fast"
+    ],
+    "spellSpeed": "Szybkie",
+    "spellSpeedRef": "Fast",
+    "rarity": "RZADKIE",
+    "rarityRef": "Rare",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Zaklęcie",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "Tylko zwykłe",
+      "Wieczność",
+      "Karty o parzystym koszcie",
+      "Pojedynczy",
+      "Standardowy"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX008-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 2,
+    "cost": 2,
+    "health": 2,
+    "description": "<link=vocab.Attack><style=Vocab>Atak</style></link>: <link=keyword.Stun><sprite name=Stunned><style=Keyword>Ogłusz</style></link> <link=vocab.Strongest><style=Vocab>Najsilniejszego</style></link> wroga w tylnym rzędzie.",
+    "descriptionRaw": "Atak: Ogłusz Najsilniejszego wroga w tylnym rzędzie.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "Wśród oddziałów Ambessy Medardy nikt tak jak Rictus nie ucieleśniał Zasad Siły. Raz za razem udowadniał, że jest godzien zaufania swojej generał.",
+    "artistName": "Envar Studio",
+    "name": "Rictus",
+    "cardCode": "98NX008",
+    "keywords": [],
+    "keywordRefs": [],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "RZADKIE",
+    "rarityRef": "Rare",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Jednostka",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX004-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 6,
+    "health": 0,
+    "description": "Sojusznik <link=vocab.Strike><style=Vocab>uderza</style></link> we wroga. Jeśli wróg zginie, <link=vocab.Rally><style=Vocab>Zjednocz Siły</style></link>. ",
+    "descriptionRaw": "Sojusznik uderza we wroga. Jeśli wróg zginie, Zjednocz Siły. ",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "„Gdy dość się nas już zebrało, generał zaczęła rozprawiać o tym, co znaczy być Noxianami. Potem potoczyły się głowy... i pojęłam, że nas podbito”. <br>– Valijska Tuco, przymusowo wcielona do armii",
+    "artistName": "League of Legends",
+    "name": "Publiczna Egzekucja",
+    "cardCode": "98NX004",
+    "keywords": [
+      "Powolne"
+    ],
+    "keywordRefs": [
+      "Slow"
+    ],
+    "spellSpeed": "Powolne",
+    "spellSpeedRef": "Slow",
+    "rarity": "EPICKIE",
+    "rarityRef": "Epic",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Zaklęcie",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX006-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 3,
+    "health": 0,
+    "description": "<link=keyword.Stun><sprite name=Stunned><style=Keyword>Ogłusz</style></link> wroga. Jeśli jest <br>już <link=keyword.Stun><sprite name=Stunned><style=Keyword>Ogłuszony</style></link>, zamiast tego zadaj mu 6 pkt. obrażeń.",
+    "descriptionRaw": "Ogłusz wroga. Jeśli jest już Ogłuszony, zamiast tego zadaj mu 6 pkt. obrażeń.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "Na polu bitwy nie ma miejsca na litość. Jak wilk – uderzamy przy pierwszej sposobności.",
+    "artistName": "League of Legends",
+    "name": "Rozdzierające Uderzenie",
+    "cardCode": "98NX006",
+    "keywords": [
+      "Powolne"
+    ],
+    "keywordRefs": [
+      "Slow"
+    ],
+    "spellSpeed": "Powolne",
+    "spellSpeedRef": "Slow",
+    "rarity": "ZWYKŁE",
+    "rarityRef": "Common",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Zaklęcie",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98NX006"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX005.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX005-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 1,
+    "health": 0,
+    "description": "<link=keyword.Stun><sprite name=Stunned><style=Keyword>Ogłusz</style></link> wroga. Stwórz kartę <link=card.create><style=AssociatedCard>Rozdzierające Uderzenie</style></link> w ręce.",
+    "descriptionRaw": "Ogłusz wroga. Stwórz kartę Rozdzierające Uderzenie w ręce.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "Jak pustynny lis – obserwujemy, nasłuchujemy i kroczymy w dal.",
+    "artistName": "League of Legends",
+    "name": "Przebiegły Zamach",
+    "cardCode": "98NX005",
+    "keywords": [
+      "Szybkie"
+    ],
+    "keywordRefs": [
+      "Fast"
+    ],
+    "spellSpeed": "Szybkie",
+    "spellSpeedRef": "Fast",
+    "rarity": "ZWYKŁE",
+    "rarityRef": "Common",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Zaklęcie",
+    "collectible": false,
+    "set": "Tpoc"
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX009-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus",
+      "Piltover i Zaun"
+    ],
+    "regionRefs": [
+      "Noxus",
+      "PiltoverZaun"
+    ],
+    "attack": 2,
+    "cost": 1,
+    "health": 1,
+    "description": "<link=keyword.Support><style=Keyword>Wsparcie</style></link>: Zadaj 1 pkt. obrażeń wspieranemu przeze mnie sojusznikowi, aby przyznać mi +1|+0 i <link=keyword.Elusive><sprite name=Elusive><style=Keyword>Nieuchwytność</style></link> w tej rundzie.\r\n",
+    "descriptionRaw": "Wsparcie: Zadaj 1 pkt. obrażeń wspieranemu przeze mnie sojusznikowi, aby przyznać mi +1|+0 i Nieuchwytność w tej rundzie.\r\n",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "„Dziewczyna odegra swą rolę. Jest świetnie wyszkolona i oddana sprawie. Dzięki jej przebiegłości i naiwności Kirammanów wilk urządzi sobie z nich ucztę”. – Ambessa Medarda",
+    "artistName": "Envar Studio",
+    "name": "Maddie",
+    "cardCode": "98NX009",
+    "keywords": [
+      "Wsparcie"
+    ],
+    "keywordRefs": [
+      "Support"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "RZADKIE",
+    "rarityRef": "Rare",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Jednostka",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "Tylko zwykłe",
+      "Wieczność",
+      "Karty o parzystym koszcie",
+      "Pojedynczy",
+      "Standardowy"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX012.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NX012-full.png"
+      }
+    ],
+    "regions": [
+      "Noxus"
+    ],
+    "regionRefs": [
+      "Noxus"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "Zadaj 5 pkt. obrażeń swojemu Nexusowi.\r\nDaj sojusznikowi <link=keyword.SpellShield><sprite name=SpellShield><style=Keyword>Tarczę Magii</style></link> w tej rundzie i usuń go z walki.",
+    "descriptionRaw": "Zadaj 5 pkt. obrażeń swojemu Nexusowi.\r\nDaj sojusznikowi Tarczę Magii w tej rundzie i usuń go z walki.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "",
+    "name": "Kałuża Krwi",
+    "cardCode": "98NX012",
+    "keywords": [
+      "Szybkie"
+    ],
+    "keywordRefs": [
+      "Fast"
+    ],
+    "spellSpeed": "Szybkie",
+    "spellSpeedRef": "Fast",
+    "rarity": "RZADKIE",
+    "rarityRef": "Rare",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Zaklęcie",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "Tylko zwykłe",
+      "Wieczność",
+      "Karty o parzystym koszcie",
+      "Pojedynczy",
+      "Standardowy"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH010.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH010-full.png"
       }
     ],
     "regions": [
@@ -62,8 +697,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH004-full.png"
       }
     ],
     "regions": [
@@ -104,8 +739,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH002.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH002-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH002.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH002-full.png"
       }
     ],
     "regions": [
@@ -162,8 +797,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH007-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH007-full.png"
       }
     ],
     "regions": [
@@ -220,8 +855,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH011.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH011-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH011.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH011-full.png"
       }
     ],
     "regions": [
@@ -278,8 +913,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH006-full.png"
       }
     ],
     "regions": [
@@ -339,8 +974,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH001-full.png"
       }
     ],
     "regions": [
@@ -381,8 +1016,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH001T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH001T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH001T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH001T1-full.png"
       }
     ],
     "regions": [
@@ -425,8 +1060,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH008-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH008-full.png"
       }
     ],
     "regions": [
@@ -483,8 +1118,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH012.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH012-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH012.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH012-full.png"
       }
     ],
     "regions": [
@@ -541,8 +1176,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH009-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH009-full.png"
       }
     ],
     "regions": [
@@ -599,8 +1234,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH004T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH004T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH004T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH004T1-full.png"
       }
     ],
     "regions": [
@@ -641,8 +1276,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH004T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH004T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH004T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH004T2-full.png"
       }
     ],
     "regions": [
@@ -690,8 +1325,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH005.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SH005-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH005.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SH005-full.png"
       }
     ],
     "regions": [
@@ -736,8 +1371,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB030.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB030-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB030.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB030-full.png"
       }
     ],
     "regions": [
@@ -779,8 +1414,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB030T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB030T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB030T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB030T1-full.png"
       }
     ],
     "regions": [
@@ -825,8 +1460,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB030T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB030T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB030T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB030T2-full.png"
       }
     ],
     "regions": [
@@ -865,8 +1500,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB030T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB030T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB030T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB030T3-full.png"
       }
     ],
     "regions": [
@@ -910,8 +1545,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB013.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB013-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB013.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB013-full.png"
       }
     ],
     "regions": [
@@ -957,8 +1592,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB013T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB013T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB013T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB013T1-full.png"
       }
     ],
     "regions": [
@@ -1002,8 +1637,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB013T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB013T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB013T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB013T2-full.png"
       }
     ],
     "regions": [
@@ -1048,8 +1683,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB041.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB041-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB041.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB041-full.png"
       }
     ],
     "regions": [
@@ -1092,8 +1727,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB001-full.png"
       }
     ],
     "regions": [
@@ -1136,8 +1771,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB007-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB007-full.png"
       }
     ],
     "regions": [
@@ -1178,8 +1813,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB014.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB014-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB014.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB014-full.png"
       }
     ],
     "regions": [
@@ -1224,8 +1859,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB031.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB031-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB031.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB031-full.png"
       }
     ],
     "regions": [
@@ -1274,8 +1909,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB031T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB031T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB031T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB031T1-full.png"
       }
     ],
     "regions": [
@@ -1320,8 +1955,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB031T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB031T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB031T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB031T2-full.png"
       }
     ],
     "regions": [
@@ -1366,8 +2001,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB008-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB008-full.png"
       }
     ],
     "regions": [
@@ -1410,8 +2045,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB021.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB021-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB021.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB021-full.png"
       }
     ],
     "regions": [
@@ -1452,8 +2087,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB039.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB039-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB039.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB039-full.png"
       }
     ],
     "regions": [
@@ -1499,8 +2134,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB044.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB044-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB044.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB044-full.png"
       }
     ],
     "regions": [
@@ -1546,8 +2181,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB044T4.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB044T4-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB044T4.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB044T4-full.png"
       }
     ],
     "regions": [
@@ -1591,8 +2226,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB044T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB044T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB044T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB044T2-full.png"
       }
     ],
     "regions": [
@@ -1636,8 +2271,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB044T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB044T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB044T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB044T3-full.png"
       }
     ],
     "regions": [
@@ -1682,8 +2317,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB044T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB044T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB044T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB044T1-full.png"
       }
     ],
     "regions": [
@@ -1726,8 +2361,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB035.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB035-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB035.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB035-full.png"
       }
     ],
     "regions": [
@@ -1770,8 +2405,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB016.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB016-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB016.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB016-full.png"
       }
     ],
     "regions": [
@@ -1812,8 +2447,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB027.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB027-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB027.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB027-full.png"
       }
     ],
     "regions": [
@@ -1852,8 +2487,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB011.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB011-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB011.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB011-full.png"
       }
     ],
     "regions": [
@@ -1890,8 +2525,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB043.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB043-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB043.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB043-full.png"
       }
     ],
     "regions": [
@@ -1936,8 +2571,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB020.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB020-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB020.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB020-full.png"
       }
     ],
     "regions": [
@@ -1984,8 +2619,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB020T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB020T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB020T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB020T2-full.png"
       }
     ],
     "regions": [
@@ -2031,8 +2666,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB020T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB020T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB020T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB020T1-full.png"
       }
     ],
     "regions": [
@@ -2076,8 +2711,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB020T4.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB020T4-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB020T4.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB020T4-full.png"
       }
     ],
     "regions": [
@@ -2121,8 +2756,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB020T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB020T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB020T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB020T3-full.png"
       }
     ],
     "regions": [
@@ -2165,8 +2800,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB012.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB012-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB012.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB012-full.png"
       }
     ],
     "regions": [
@@ -2207,8 +2842,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB033.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB033-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB033.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB033-full.png"
       }
     ],
     "regions": [
@@ -2247,8 +2882,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB025.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB025-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB025.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB025-full.png"
       }
     ],
     "regions": [
@@ -2289,8 +2924,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB046.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB046-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB046.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB046-full.png"
       }
     ],
     "regions": [
@@ -2330,8 +2965,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB037.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB037-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB037.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB037-full.png"
       }
     ],
     "regions": [
@@ -2373,8 +3008,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB037T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB037T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB037T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB037T1-full.png"
       }
     ],
     "regions": [
@@ -2416,8 +3051,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB037T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB037T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB037T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB037T2-full.png"
       }
     ],
     "regions": [
@@ -2458,8 +3093,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB032.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB032-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB032.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB032-full.png"
       }
     ],
     "regions": [
@@ -2500,8 +3135,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB004-full.png"
       }
     ],
     "regions": [
@@ -2540,8 +3175,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB017.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB017-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB017.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB017-full.png"
       }
     ],
     "regions": [
@@ -2578,8 +3213,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB042.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB042-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB042.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB042-full.png"
       }
     ],
     "regions": [
@@ -2620,8 +3255,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB024.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB024-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB024.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB024-full.png"
       }
     ],
     "regions": [
@@ -2658,8 +3293,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB036.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB036-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB036.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB036-full.png"
       }
     ],
     "regions": [
@@ -2700,8 +3335,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB045.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB045-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB045.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB045-full.png"
       }
     ],
     "regions": [
@@ -2746,8 +3381,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB006-full.png"
       }
     ],
     "regions": [
@@ -2788,8 +3423,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB018.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB018-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB018.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB018-full.png"
       }
     ],
     "regions": [
@@ -2830,8 +3465,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB026.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB026-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB026.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB026-full.png"
       }
     ],
     "regions": [
@@ -2874,8 +3509,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB012T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB012T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB012T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB012T2-full.png"
       }
     ],
     "regions": [
@@ -2918,8 +3553,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB012T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB012T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB012T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB012T1-full.png"
       }
     ],
     "regions": [
@@ -2960,8 +3595,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB019.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB019-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB019.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB019-full.png"
       }
     ],
     "regions": [
@@ -3002,8 +3637,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB040.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB040-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB040.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB040-full.png"
       }
     ],
     "regions": [
@@ -3044,8 +3679,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB010.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB010-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB010.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB010-full.png"
       }
     ],
     "regions": [
@@ -3088,8 +3723,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB002.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB002-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB002.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB002-full.png"
       }
     ],
     "regions": [
@@ -3128,8 +3763,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB010T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB010T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB010T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB010T2-full.png"
       }
     ],
     "regions": [
@@ -3170,8 +3805,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB010T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB010T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB010T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB010T1-full.png"
       }
     ],
     "regions": [
@@ -3212,8 +3847,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB019T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB019T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB019T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB019T2-full.png"
       }
     ],
     "regions": [
@@ -3254,8 +3889,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB019T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB019T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB019T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB019T1-full.png"
       }
     ],
     "regions": [
@@ -3296,8 +3931,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB009-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB009-full.png"
       }
     ],
     "regions": [
@@ -3336,8 +3971,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB025T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB025T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB025T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB025T2-full.png"
       }
     ],
     "regions": [
@@ -3380,8 +4015,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB047.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB047-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB047.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB047-full.png"
       }
     ],
     "regions": [
@@ -3422,8 +4057,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB040T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB040T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB040T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB040T1-full.png"
       }
     ],
     "regions": [
@@ -3464,8 +4099,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB040T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB040T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB040T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB040T2-full.png"
       }
     ],
     "regions": [
@@ -3506,8 +4141,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB038.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB038-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB038.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB038-full.png"
       }
     ],
     "regions": [
@@ -3544,8 +4179,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB015.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB015-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB015.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB015-full.png"
       }
     ],
     "regions": [
@@ -3586,8 +4221,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SB003-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SB003-full.png"
       }
     ],
     "regions": [
@@ -3632,8 +4267,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BW003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BW003-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BW003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BW003-full.png"
       }
     ],
     "regions": [
@@ -3674,8 +4309,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BW004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BW004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BW004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BW004-full.png"
       }
     ],
     "regions": [
@@ -3716,8 +4351,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BW005.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BW005-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BW005.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BW005-full.png"
       }
     ],
     "regions": [
@@ -3758,8 +4393,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BW002.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BW002-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BW002.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BW002-full.png"
       }
     ],
     "regions": [
@@ -3800,8 +4435,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BW006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BW006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BW006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BW006-full.png"
       }
     ],
     "regions": [
@@ -3842,8 +4477,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ015.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ015-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ015.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ015-full.png"
       }
     ],
     "regions": [
@@ -3894,8 +4529,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ007-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ007-full.png"
       }
     ],
     "regions": [
@@ -3932,8 +4567,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ005.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ005-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ005.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ005-full.png"
       }
     ],
     "regions": [
@@ -3978,8 +4613,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ006-full.png"
       }
     ],
     "regions": [
@@ -4022,8 +4657,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ006T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ006T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ006T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ006T2-full.png"
       }
     ],
     "regions": [
@@ -4067,8 +4702,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ006T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ006T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ006T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ006T3-full.png"
       }
     ],
     "regions": [
@@ -4113,8 +4748,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ006T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ006T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ006T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ006T1-full.png"
       }
     ],
     "regions": [
@@ -4160,8 +4795,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ001-full.png"
       }
     ],
     "regions": [
@@ -4200,8 +4835,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ001T4.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ001T4-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ001T4.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ001T4-full.png"
       }
     ],
     "regions": [
@@ -4245,8 +4880,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ001T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ001T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ001T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ001T2-full.png"
       }
     ],
     "regions": [
@@ -4292,8 +4927,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ001T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ001T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ001T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ001T1-full.png"
       }
     ],
     "regions": [
@@ -4334,8 +4969,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ004-full.png"
       }
     ],
     "regions": [
@@ -4378,8 +5013,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ008-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ008-full.png"
       }
     ],
     "regions": [
@@ -4420,8 +5055,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ009-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ009-full.png"
       }
     ],
     "regions": [
@@ -4462,8 +5097,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ014.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ014-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ014.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ014-full.png"
       }
     ],
     "regions": [
@@ -4514,8 +5149,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ013.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98PZ013-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ013.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98PZ013-full.png"
       }
     ],
     "regions": [
@@ -4569,418 +5204,11 @@
   },
   {
     "associatedCards": [],
-    "associatedCardRefs": [
-      "98NX003T1",
-      "98NX003T2",
-      "04NX022T1"
-    ],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX003-full.png"
-      }
-    ],
-    "regions": [
-      "Noxus"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 5,
-    "cost": 4,
-    "health": 3,
-    "description": "W każdej rundzie, gdy po raz pierwszy zabiję wroga, stwórz w ręce kartę <link=card.create><style=AssociatedCard>Najazd o Północy</style></link>.",
-    "descriptionRaw": "W każdej rundzie, gdy po raz pierwszy zabiję wroga, stwórz w ręce kartę Najazd o Północy.",
-    "levelupDescription": "Zaatakowano 5+ razy. <style=Variable></style>",
-    "levelupDescriptionRaw": "Zaatakowano 5+ razy. ",
-    "flavorText": "„Masz rację! Generał Medarda nie szanuje mnie ani jako wojownika, ani jako stratega! Zapracowałem na awans. Czas jej wszystko wygarnąć!” <br>– Bezimienny żołnierz z Noxusu (uznany za zmarłego)",
-    "artistName": "Envar Studio",
-    "name": "Ambessa",
-    "cardCode": "98NX003",
-    "keywords": [
-      "Wyzwanie",
-      "Bariera"
-    ],
-    "keywordRefs": [
-      "Challenger",
-      "Barrier"
-    ],
-    "spellSpeed": "",
-    "spellSpeedRef": "",
-    "rarity": "Bohater",
-    "rarityRef": "Champion",
-    "subtypes": [],
-    "supertype": "Bohater",
-    "type": "Jednostka",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [
-      "98NX003",
-      "98NX003T1"
-    ],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX003T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX003T2-full.png"
-      }
-    ],
-    "regions": [
-      "Noxus"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 0,
-    "cost": 6,
-    "health": 0,
-    "description": "Sojusznik <link=vocab.Strike><style=Vocab>uderza</style></link> wroga. Jeśli umrze, <link=vocab.Rally><style=Vocab>Zjednocz Siły</style></link>.\r\nStwórz w swojej talii kartę <link=card.level1><style=AssociatedCard>Ambessa</style></link>.",
-    "descriptionRaw": "Sojusznik uderza wroga. Jeśli umrze, Zjednocz Siły.\r\nStwórz w swojej talii kartę Ambessa.",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "„Gdy dość się nas już zebrało, generał zaczęła rozprawiać o tym, co znaczy być Noxianami. Potem potoczyły się głowy... i pojęłam, że nas podbito”. <br>– Valijska Tuco, przymusowo wcielona do armii",
-    "artistName": "League of Legends",
-    "name": "Publiczna Egzekucja Ambessy",
-    "cardCode": "98NX003T2",
-    "keywords": [
-      "Powolne"
-    ],
-    "keywordRefs": [
-      "Slow"
-    ],
-    "spellSpeed": "Powolne",
-    "spellSpeedRef": "Slow",
-    "rarity": "Brak",
-    "rarityRef": "None",
-    "subtypes": [],
-    "supertype": "Bohater",
-    "type": "Zaklęcie",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [
-      "98NX003",
-      "98NX003T2",
-      "04NX022T1"
-    ],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX003T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX003T1-full.png"
-      }
-    ],
-    "regions": [
-      "Noxus"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 6,
-    "cost": 4,
-    "health": 4,
-    "description": "Co rundę, gdy po raz pierwszy zabiję wroga, <link=vocab.Rally><style=Vocab>Zjednocz Siły</style></link>.",
-    "descriptionRaw": "Co rundę, gdy po raz pierwszy zabiję wroga, Zjednocz Siły.",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "„Cóż... Posłuchałem twojej rady i stawiłem czoła generał Medardzie. Powiedziała mi, że jestem «zbędny», «zwykłym pionkiem» i że «lepiej byłoby mi umrzeć», niż marnować jej czas. Nie będę nadstawiać karku... póki jeszcze go mam” <br>– Bezimienny żołnierz z Noxusu (uznany za zmarłego)",
-    "artistName": "Envar Studio",
-    "name": "Ambessa",
-    "cardCode": "98NX003T1",
-    "keywords": [
-      "Wyzwanie",
-      "Bariera"
-    ],
-    "keywordRefs": [
-      "Challenger",
-      "Barrier"
-    ],
-    "spellSpeed": "",
-    "spellSpeedRef": "",
-    "rarity": "Bohater",
-    "rarityRef": "Champion",
-    "subtypes": [],
-    "supertype": "Bohater",
-    "type": "Jednostka",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX007-full.png"
-      }
-    ],
-    "regions": [
-      "Noxus"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 0,
-    "cost": 4,
-    "health": 0,
-    "description": "Przywołaj dokładną kopię sprzymierzonego stronnika.",
-    "descriptionRaw": "Przywołaj dokładną kopię sprzymierzonego stronnika.",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "„Dostąpiliście najwyższego zaszczytu: będziecie służyć Noxusowi. Przyniesiecie chwałę imperium i w jego imię zginiecie jako bohaterowie”. <br>– Zawiadomienie o poborze do noxiańskiej armii",
-    "artistName": "Wild Blue",
-    "name": "Pobór",
-    "cardCode": "98NX007",
-    "keywords": [
-      "Powolne"
-    ],
-    "keywordRefs": [
-      "Slow"
-    ],
-    "spellSpeed": "Powolne",
-    "spellSpeedRef": "Slow",
-    "rarity": "EPICKIE",
-    "rarityRef": "Epic",
-    "subtypes": [],
-    "supertype": "",
-    "type": "Zaklęcie",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX008-full.png"
-      }
-    ],
-    "regions": [
-      "Noxus"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 2,
-    "cost": 2,
-    "health": 2,
-    "description": "<link=vocab.Attack><style=Vocab>Atak</style></link>: <link=keyword.Stun><sprite name=Stunned><style=Keyword>Ogłusz</style></link> <link=vocab.Strongest><style=Vocab>Najsilniejszego</style></link> wroga w tylnym rzędzie.",
-    "descriptionRaw": "Atak: Ogłusz Najsilniejszego wroga w tylnym rzędzie.",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "Wśród oddziałów Ambessy Medardy nikt tak jak Rictus nie ucieleśniał Zasad Siły. Raz za razem udowadniał, że jest godzien zaufania swojej generał.",
-    "artistName": "Envar Studio",
-    "name": "Rictus",
-    "cardCode": "98NX008",
-    "keywords": [],
-    "keywordRefs": [],
-    "spellSpeed": "",
-    "spellSpeedRef": "",
-    "rarity": "RZADKIE",
-    "rarityRef": "Rare",
-    "subtypes": [],
-    "supertype": "",
-    "type": "Jednostka",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX004-full.png"
-      }
-    ],
-    "regions": [
-      "Noxus"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 0,
-    "cost": 6,
-    "health": 0,
-    "description": "Sojusznik <link=vocab.Strike><style=Vocab>uderza</style></link> we wroga. Jeśli wróg zginie, <link=vocab.Rally><style=Vocab>Zjednocz Siły</style></link>. ",
-    "descriptionRaw": "Sojusznik uderza we wroga. Jeśli wróg zginie, Zjednocz Siły. ",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "„Gdy dość się nas już zebrało, generał zaczęła rozprawiać o tym, co znaczy być Noxianami. Potem potoczyły się głowy... i pojęłam, że nas podbito”. <br>– Valijska Tuco, przymusowo wcielona do armii",
-    "artistName": "League of Legends",
-    "name": "Publiczna Egzekucja",
-    "cardCode": "98NX004",
-    "keywords": [
-      "Powolne"
-    ],
-    "keywordRefs": [
-      "Slow"
-    ],
-    "spellSpeed": "Powolne",
-    "spellSpeedRef": "Slow",
-    "rarity": "EPICKIE",
-    "rarityRef": "Epic",
-    "subtypes": [],
-    "supertype": "",
-    "type": "Zaklęcie",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX006-full.png"
-      }
-    ],
-    "regions": [
-      "Noxus"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 0,
-    "cost": 3,
-    "health": 0,
-    "description": "<link=keyword.Stun><sprite name=Stunned><style=Keyword>Ogłusz</style></link> wroga. Jeśli jest <br>już <link=keyword.Stun><sprite name=Stunned><style=Keyword>Ogłuszony</style></link>, zamiast tego zadaj mu 6 pkt. obrażeń.",
-    "descriptionRaw": "Ogłusz wroga. Jeśli jest już Ogłuszony, zamiast tego zadaj mu 6 pkt. obrażeń.",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "Na polu bitwy nie ma miejsca na litość. Jak wilk – uderzamy przy pierwszej sposobności.",
-    "artistName": "League of Legends",
-    "name": "Rozdzierające Uderzenie",
-    "cardCode": "98NX006",
-    "keywords": [
-      "Powolne"
-    ],
-    "keywordRefs": [
-      "Slow"
-    ],
-    "spellSpeed": "Powolne",
-    "spellSpeedRef": "Slow",
-    "rarity": "ZWYKŁE",
-    "rarityRef": "Common",
-    "subtypes": [],
-    "supertype": "",
-    "type": "Zaklęcie",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [
-      "98NX006"
-    ],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX005.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX005-full.png"
-      }
-    ],
-    "regions": [
-      "Noxus"
-    ],
-    "regionRefs": [
-      "Noxus"
-    ],
-    "attack": 0,
-    "cost": 1,
-    "health": 0,
-    "description": "<link=keyword.Stun><sprite name=Stunned><style=Keyword>Ogłusz</style></link> wroga. Stwórz kartę <link=card.create><style=AssociatedCard>Rozdzierające Uderzenie</style></link> w ręce.",
-    "descriptionRaw": "Ogłusz wroga. Stwórz kartę Rozdzierające Uderzenie w ręce.",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "Jak pustynny lis – obserwujemy, nasłuchujemy i kroczymy w dal.",
-    "artistName": "League of Legends",
-    "name": "Przebiegły Zamach",
-    "cardCode": "98NX005",
-    "keywords": [
-      "Szybkie"
-    ],
-    "keywordRefs": [
-      "Fast"
-    ],
-    "spellSpeed": "Szybkie",
-    "spellSpeedRef": "Fast",
-    "rarity": "ZWYKŁE",
-    "rarityRef": "Common",
-    "subtypes": [],
-    "supertype": "",
-    "type": "Zaklęcie",
-    "collectible": false,
-    "set": "Tpoc"
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NX009-full.png"
-      }
-    ],
-    "regions": [
-      "Noxus",
-      "Piltover i Zaun"
-    ],
-    "regionRefs": [
-      "Noxus",
-      "PiltoverZaun"
-    ],
-    "attack": 2,
-    "cost": 1,
-    "health": 1,
-    "description": "<link=keyword.Support><style=Keyword>Wsparcie</style></link>: Zadaj 1 pkt. obrażeń wspieranemu przeze mnie sojusznikowi, aby przyznać mi +1|+0 i <link=keyword.Elusive><sprite name=Elusive><style=Keyword>Nieuchwytność</style></link> w tej rundzie.\r\n",
-    "descriptionRaw": "Wsparcie: Zadaj 1 pkt. obrażeń wspieranemu przeze mnie sojusznikowi, aby przyznać mi +1|+0 i Nieuchwytność w tej rundzie.\r\n",
-    "levelupDescription": "",
-    "levelupDescriptionRaw": "",
-    "flavorText": "„Dziewczyna odegra swą rolę. Jest świetnie wyszkolona i oddana sprawie. Dzięki jej przebiegłości i naiwności Kirammanów wilk urządzi sobie z nich ucztę”. – Ambessa Medarda",
-    "artistName": "Envar Studio",
-    "name": "Maddie",
-    "cardCode": "98NX009",
-    "keywords": [
-      "Wsparcie"
-    ],
-    "keywordRefs": [
-      "Support"
-    ],
-    "spellSpeed": "",
-    "spellSpeedRef": "",
-    "rarity": "RZADKIE",
-    "rarityRef": "Rare",
-    "subtypes": [],
-    "supertype": "",
-    "type": "Jednostka",
-    "collectible": false,
-    "set": "Tpoc",
-    "formats": [
-      "Tylko zwykłe",
-      "Wieczność",
-      "Karty o parzystym koszcie",
-      "Pojedynczy",
-      "Standardowy"
-    ],
-    "formatRefs": [
-      "client_Formats_CommonsOnly_name",
-      "client_Formats_Eternal_name",
-      "client_Formats_EvenCostCards_name",
-      "client_Deckbuilder_RulesFilters_Singleton",
-      "client_Formats_Standard_name"
-    ]
-  },
-  {
-    "associatedCards": [],
-    "associatedCardRefs": [],
-    "assets": [
-      {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU015.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU015-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU015.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU015-full.png"
       }
     ],
     "regions": [
@@ -5021,8 +5249,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU007-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU007-full.png"
       }
     ],
     "regions": [
@@ -5065,8 +5293,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU014.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU014-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU014.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU014-full.png"
       }
     ],
     "regions": [
@@ -5103,8 +5331,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU006-full.png"
       }
     ],
     "regions": [
@@ -5147,8 +5375,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU009-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU009-full.png"
       }
     ],
     "regions": [
@@ -5191,8 +5419,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU003-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU003-full.png"
       }
     ],
     "regions": [
@@ -5233,8 +5461,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU005.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU005-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU005.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU005-full.png"
       }
     ],
     "regions": [
@@ -5281,8 +5509,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU004-full.png"
       }
     ],
     "regions": [
@@ -5323,8 +5551,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU004T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU004T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU004T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU004T3-full.png"
       }
     ],
     "regions": [
@@ -5369,8 +5597,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU004T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU004T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU004T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU004T1-full.png"
       }
     ],
     "regions": [
@@ -5414,8 +5642,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU004T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU004T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU004T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU004T2-full.png"
       }
     ],
     "regions": [
@@ -5456,8 +5684,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU001-full.png"
       }
     ],
     "regions": [
@@ -5498,8 +5726,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU011.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU011-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU011.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU011-full.png"
       }
     ],
     "regions": [
@@ -5554,8 +5782,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU008-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU008-full.png"
       }
     ],
     "regions": [
@@ -5598,8 +5826,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU010.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU010-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU010.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU010-full.png"
       }
     ],
     "regions": [
@@ -5642,8 +5870,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU016.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98RU016-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU016.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98RU016-full.png"
       }
     ],
     "regions": [
@@ -5684,8 +5912,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI003-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI003-full.png"
       }
     ],
     "regions": [
@@ -5726,8 +5954,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI002.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI002-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI002.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI002-full.png"
       }
     ],
     "regions": [
@@ -5768,8 +5996,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI002T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI002T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI002T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI002T1-full.png"
       }
     ],
     "regions": [
@@ -5824,8 +6052,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI002T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI002T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI002T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI002T2-full.png"
       }
     ],
     "regions": [
@@ -5880,8 +6108,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI008.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI008-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI008.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI008-full.png"
       }
     ],
     "regions": [
@@ -5936,8 +6164,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI007.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI007-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI007.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI007-full.png"
       }
     ],
     "regions": [
@@ -5992,8 +6220,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI006.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98SI006-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI006.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98SI006-full.png"
       }
     ],
     "regions": [
@@ -6011,7 +6239,7 @@
     "levelupDescriptionRaw": "",
     "flavorText": "",
     "artistName": "",
-    "name": "Relikt Veigara z Podpisem",
+    "name": "Flagowy Relikt Veigara",
     "cardCode": "98SI006",
     "keywords": [
       "Błyskawiczne"
@@ -6048,8 +6276,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98DE004.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98DE004-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98DE004.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98DE004-full.png"
       }
     ],
     "regions": [
@@ -6106,8 +6334,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98DE001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98DE001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98DE001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98DE001-full.png"
       }
     ],
     "regions": [
@@ -6148,8 +6376,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR003.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR003-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR003.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR003-full.png"
       }
     ],
     "regions": [
@@ -6190,8 +6418,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR016.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR016-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR016.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR016-full.png"
       }
     ],
     "regions": [
@@ -6228,8 +6456,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR019.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR019-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR019.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR019-full.png"
       }
     ],
     "regions": [
@@ -6271,8 +6499,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR028.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR028-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR028.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR028-full.png"
       }
     ],
     "regions": [
@@ -6321,8 +6549,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR028T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR028T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR028T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR028T2-full.png"
       }
     ],
     "regions": [
@@ -6377,8 +6605,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR028T4.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR028T4-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR028T4.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR028T4-full.png"
       }
     ],
     "regions": [
@@ -6433,8 +6661,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR028T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR028T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR028T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR028T1-full.png"
       }
     ],
     "regions": [
@@ -6489,8 +6717,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR028T3.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR028T3-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR028T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR028T3-full.png"
       }
     ],
     "regions": [
@@ -6549,8 +6777,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR021.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR021-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR021.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR021-full.png"
       }
     ],
     "regions": [
@@ -6591,12 +6819,321 @@
   {
     "associatedCards": [],
     "associatedCardRefs": [
+      "98FR029T4",
+      "04FR005T4",
+      "04FR001T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR029.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR029-full.png"
+      }
+    ],
+    "regions": [
+      "Freljord"
+    ],
+    "regionRefs": [
+      "Freljord"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "I–II: <link=vocab.Advance><style=Vocab>Przesuń naprzód</style></link> lokację do 0 albo niech karta <link=card.thrall><style=AssociatedCard>Niewolnik z Mroźnej Straży</style></link> i <link=vocab.Strongest><style=Vocab>najsilniejszy</style></link> wróg uderzą się nawzajem.\r\nIII: Wybierz kartę <link=card.self><style=AssociatedCard>Obserwator</style></link> w ręce. Potrój jej statystyki i przyznaj jej <link=keyword.Overwhelm><sprite name=Overwhelm><style=Keyword>Zmiażdżenie</style></link> oraz „<link=vocab.Play><style=Vocab>Zagraj</style></link>: Rozpoczynam Darmowy Atak”.",
+    "descriptionRaw": "I–II: Przesuń naprzód lokację do 0 albo niech karta Niewolnik z Mroźnej Straży i najsilniejszy wróg uderzą się nawzajem.\r\nIII: Wybierz kartę Obserwator w ręce. Potrój jej statystyki i przyznaj jej Zmiażdżenie oraz „Zagraj: Rozpoczynam Darmowy Atak”.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "Wild Blue",
+    "name": "Koniec",
+    "cardCode": "98FR029",
+    "keywords": [
+      "Lokacja"
+    ],
+    "keywordRefs": [
+      "LandmarkVisualOnly"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "EPICKIE",
+    "rarityRef": "Epic",
+    "subtypes": [
+      "FABUŁA"
+    ],
+    "supertype": "",
+    "type": "Lokacja",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "Tylko zwykłe",
+      "Wieczność",
+      "Karty o parzystym koszcie",
+      "Pojedynczy",
+      "Standardowy"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98FR029",
+      "98FR029T2",
+      "04FR001T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR029T4.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR029T4-full.png"
+      }
+    ],
+    "regions": [
+      "Freljord"
+    ],
+    "regionRefs": [
+      "Freljord"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "<link=vocab.Advance><style=Vocab>Przesuń naprzód</style></link> lokację do 0 albo niech karta <link=card.thrall><style=AssociatedCard>Niewolnik z Mroźnej Straży</style></link> i <link=vocab.Strongest><style=Vocab>najsilniejszy</style></link> wróg uderzą się nawzajem.",
+    "descriptionRaw": "Przesuń naprzód lokację do 0 albo niech karta Niewolnik z Mroźnej Straży i najsilniejszy wróg uderzą się nawzajem.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "Wild Blue",
+    "name": "Nieunikniony Finał",
+    "cardCode": "98FR029T4",
+    "keywords": [
+      "Umiejętność",
+      "Skupienie"
+    ],
+    "keywordRefs": [
+      "Skill",
+      "Focus"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "ZWYKŁE",
+    "rarityRef": "Common",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Umiejętność",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "Tylko zwykłe",
+      "Wieczność",
+      "Karty o parzystym koszcie",
+      "Pojedynczy",
+      "Standardowy"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98FR029T4",
+      "04FR005T4",
+      "04FR001T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR029T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR029T2-full.png"
+      }
+    ],
+    "regions": [
+      "Freljord"
+    ],
+    "regionRefs": [
+      "Freljord"
+    ],
+    "attack": 0,
+    "cost": 8,
+    "health": 0,
+    "description": "I–II: <link=vocab.Advance><style=Vocab>Przesuń naprzód</style></link> lokację do 0 albo niech karta <link=card.thrall><style=AssociatedCard>Niewolnik z Mroźnej Straży</style></link> i <link=vocab.Strongest><style=Vocab>najsilniejszy</style></link> wróg uderzą się nawzajem.\r\nIII: Wybierz kartę <link=card.self><style=AssociatedCard>Obserwator</style></link> w ręce. Potrój jej statystyki i przyznaj jej <link=keyword.Overwhelm><sprite name=Overwhelm><style=Keyword>Zmiażdżenie</style></link> oraz „<link=vocab.Play><style=Vocab>Zagraj</style></link>: Rozpoczynam Darmowy Atak”.",
+    "descriptionRaw": "I–II: Przesuń naprzód lokację do 0 albo niech karta Niewolnik z Mroźnej Straży i najsilniejszy wróg uderzą się nawzajem.\r\nIII: Wybierz kartę Obserwator w ręce. Potrój jej statystyki i przyznaj jej Zmiażdżenie oraz „Zagraj: Rozpoczynam Darmowy Atak”.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "Wild Blue",
+    "name": "Koniec",
+    "cardCode": "98FR029T2",
+    "keywords": [
+      "Lokacja"
+    ],
+    "keywordRefs": [
+      "LandmarkVisualOnly"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "Brak",
+    "rarityRef": "None",
+    "subtypes": [
+      "FABUŁA"
+    ],
+    "supertype": "",
+    "type": "Lokacja",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "Tylko zwykłe",
+      "Wieczność",
+      "Karty o parzystym koszcie",
+      "Pojedynczy",
+      "Standardowy"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "98FR029T3",
+      "04FR005T4",
+      "04FR001T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR029T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR029T1-full.png"
+      }
+    ],
+    "regions": [
+      "Freljord"
+    ],
+    "regionRefs": [
+      "Freljord"
+    ],
+    "attack": 0,
+    "cost": 8,
+    "health": 0,
+    "description": "I–II: <link=vocab.Advance><style=Vocab>Przesuń naprzód</style></link> lokację do 0 albo niech karta <link=card.thrall><style=AssociatedCard>Niewolnik z Mroźnej Straży</style></link> i <link=vocab.Strongest><style=Vocab>najsilniejszy</style></link> wróg uderzą się nawzajem.\r\nIII: Wybierz kartę <link=card.self><style=AssociatedCard>Obserwator</style></link> w ręce. Potrój jej statystyki i przyznaj jej <link=keyword.Overwhelm><sprite name=Overwhelm><style=Keyword>Zmiażdżenie</style></link> oraz „<link=vocab.Play><style=Vocab>Zagraj</style></link>: Rozpoczynam Darmowy Atak”.",
+    "descriptionRaw": "I–II: Przesuń naprzód lokację do 0 albo niech karta Niewolnik z Mroźnej Straży i najsilniejszy wróg uderzą się nawzajem.\r\nIII: Wybierz kartę Obserwator w ręce. Potrój jej statystyki i przyznaj jej Zmiażdżenie oraz „Zagraj: Rozpoczynam Darmowy Atak”.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "Wild Blue",
+    "name": "Koniec",
+    "cardCode": "98FR029T1",
+    "keywords": [
+      "Lokacja"
+    ],
+    "keywordRefs": [
+      "LandmarkVisualOnly"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "Brak",
+    "rarityRef": "None",
+    "subtypes": [
+      "FABUŁA"
+    ],
+    "supertype": "",
+    "type": "Lokacja",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "Tylko zwykłe",
+      "Wieczność",
+      "Karty o parzystym koszcie",
+      "Pojedynczy",
+      "Standardowy"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
+      "04FR005T4",
+      "98FR029T1"
+    ],
+    "assets": [
+      {
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR029T3.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR029T3-full.png"
+      }
+    ],
+    "regions": [
+      "Freljord"
+    ],
+    "regionRefs": [
+      "Freljord"
+    ],
+    "attack": 0,
+    "cost": 0,
+    "health": 0,
+    "description": "Wybierz kartę <link=card.self><style=AssociatedCard>Obserwator</style></link> w ręce. Potrój jej statystyki i przyznaj jej <link=keyword.Overwhelm><sprite name=Overwhelm><style=Keyword>Zmiażdżenie</style></link> oraz „<link=vocab.Play><style=Vocab>Zagraj</style></link>: Rozpoczynam Darmowy Atak”.",
+    "descriptionRaw": "Wybierz kartę Obserwator w ręce. Potrój jej statystyki i przyznaj jej Zmiażdżenie oraz „Zagraj: Rozpoczynam Darmowy Atak”.",
+    "levelupDescription": "",
+    "levelupDescriptionRaw": "",
+    "flavorText": "",
+    "artistName": "Wild Blue",
+    "name": "Kres Paktu",
+    "cardCode": "98FR029T3",
+    "keywords": [
+      "Umiejętność",
+      "Skupienie"
+    ],
+    "keywordRefs": [
+      "Skill",
+      "Focus"
+    ],
+    "spellSpeed": "",
+    "spellSpeedRef": "",
+    "rarity": "ZWYKŁE",
+    "rarityRef": "Common",
+    "subtypes": [],
+    "supertype": "",
+    "type": "Umiejętność",
+    "collectible": false,
+    "set": "Tpoc",
+    "formats": [
+      "Tylko zwykłe",
+      "Wieczność",
+      "Karty o parzystym koszcie",
+      "Pojedynczy",
+      "Standardowy"
+    ],
+    "formatRefs": [
+      "client_Formats_CommonsOnly_name",
+      "client_Formats_Eternal_name",
+      "client_Formats_EvenCostCards_name",
+      "client_Deckbuilder_RulesFilters_Singleton",
+      "client_Formats_Standard_name"
+    ]
+  },
+  {
+    "associatedCards": [],
+    "associatedCardRefs": [
       "98FR025"
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR024.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR024-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR024.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR024-full.png"
       }
     ],
     "regions": [
@@ -6637,8 +7174,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR020.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR020-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR020.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR020-full.png"
       }
     ],
     "regions": [
@@ -6685,8 +7222,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR021T2.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR021T2-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR021T2.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR021T2-full.png"
       }
     ],
     "regions": [
@@ -6731,8 +7268,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR021T1.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR021T1-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR021T1.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR021T1-full.png"
       }
     ],
     "regions": [
@@ -6779,8 +7316,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR025.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR025-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR025.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR025-full.png"
       }
     ],
     "regions": [
@@ -6823,8 +7360,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR017.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR017-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR017.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR017-full.png"
       }
     ],
     "regions": [
@@ -6861,8 +7398,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR018.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR018-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR018.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR018-full.png"
       }
     ],
     "regions": [
@@ -6903,8 +7440,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR022.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR022-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR022.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR022-full.png"
       }
     ],
     "regions": [
@@ -6945,8 +7482,8 @@
     ],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR023.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98FR023-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR023.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98FR023-full.png"
       }
     ],
     "regions": [
@@ -6987,8 +7524,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BC001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98BC001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BC001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98BC001-full.png"
       }
     ],
     "regions": [
@@ -7031,8 +7568,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98MT009.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98MT009-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98MT009.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98MT009-full.png"
       }
     ],
     "regions": [
@@ -7087,8 +7624,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98IO063.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98IO063-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98IO063.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98IO063-full.png"
       }
     ],
     "regions": [
@@ -7143,8 +7680,8 @@
     "associatedCardRefs": [],
     "assets": [
       {
-        "gameAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NE001.png",
-        "fullAbsolutePath": "http://dd.b.pvp.net/7_11_0/tpoc/pl_pl/img/cards/98NE001-full.png"
+        "gameAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NE001.png",
+        "fullAbsolutePath": "http://dd.b.pvp.net/7_12_0/tpoc/pl_pl/img/cards/98NE001-full.png"
       }
     ],
     "regions": [
